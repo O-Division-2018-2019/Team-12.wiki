@@ -153,4 +153,4 @@ The reffered websites are as follows
 
 ## 5.Make sure that the information you collect are recent enough.
 
-## 6.6.	What direct solutions are available for the need statements given for you? List all those solutions with images and brief description with proper citation.
+## 6.What direct solutions are available for the need statements given for you? List all those solutions with images and brief description with proper citation.
