@@ -182,7 +182,7 @@ Materials required
 
 11.kick drum brackets 
 
- 8. Calculate cost estimation 
+## 8. Calculate cost estimation 
 
 |Sl. no.|Parts|Cost|
 |-------|-----|----|
