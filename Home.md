@@ -149,4 +149,8 @@ The reffered websites are as follows
   |3| Servo motor| A servo motor is a actuator that allows for precise control of angular or linear position, velocity and acceleration|www.freetronics.com.| 
   |4| Stepper motors|  Motors with a special arrangement of coils that allows you to turn a fraction of a degree by sending a pulses to the motor.|www.freetronics.com|
 |5|Stepper motor driver ULN2003| to drive high current loads using digital logic circuits like arduino|www.theengineeringprojects.com |
-  |6| Circuit Board| Base plate insulating material separated from the conductive copper foil surface layer.|www.techopedia.com | 
+  |6| Circuit Board| Base plate insulating material separated from the conductive copper foil surface layer.|www.techopedia.com |  
+
+## 5.Make sure that the information you collect are recent enough.
+
+## 6.6.	What direct solutions are available for the need statements given for you? List all those solutions with images and brief description with proper citation.
