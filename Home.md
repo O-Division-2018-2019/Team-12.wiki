@@ -154,3 +154,6 @@ The reffered websites are as follows
 ## 5.Make sure that the information you collect are recent enough.
 
 ## 6.What direct solutions are available for the need statements given for you? List all those solutions with images and brief description with proper citation.
+  Arduino-Controlled Robotic Drum 
+![](https://cdn.instructables.com/FVQ/6P0Y/H5TUAQTU/FVQ6P0YH5TUAQTU.LARGE.jpg) 
+The reason to build a robotic drum is because it is plain super-awesome. It keeps a beat like clockwork. You can slow down and speed up any drum beat with precision and ease. It can even play things a real human drummer could never do.
