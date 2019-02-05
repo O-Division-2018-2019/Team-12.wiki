@@ -105,11 +105,16 @@ The Robot Guitar appears to have the standard four knobs for individual pickup v
 ## 3.Have you gone through DIY projects?
 The reffered websites are as follows
 
-https://www.instructables.com/id/Robotic-Piano-Player/
-https://www.altpress.com/news/shimon-robot-music-band/
-https://www.instructables.com/id/Arduino-As-a-Piano/
-https://www.instructables.com/id/GuitarBot/
-http://guyhoffman.com/shimon-robotic-musician/
+1.https://www.instructables.com/id/Robotic-Piano-Player/ 
+
+2.https://www.altpress.com/news/shimon-robot-music-band/ 
+
+3.https://www.instructables.com/id/Arduino-As-a-Piano/ 
+
+4.https://www.instructables.com/id/GuitarBot/
+
+5.http://guyhoffman.com/shimon-robotic-musician/
+
  
 
 
