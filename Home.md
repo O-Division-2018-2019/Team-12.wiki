@@ -102,6 +102,16 @@ image[2.5] robotic guitar
 ![](https://i.pinimg.com/originals/ce/0f/54/ce0f54fa2e4d18fba1d437ebc5bf1081.jpg)
 
 The Robot Guitar appears to have the standard four knobs for individual pickup volume and tone controls; however, in place of the bridge pickup tone knob, there is the Master Control Knob (MCK). The control functions like a “push-pull” knob: when in the down position, it functions like a standard control. When in the up position, however, the MCK is what coordinates the automatic tuning for the guitar by sending the information and power to the neck PCB through the strings. Then the PCB activates the robot tuners by contact.
+## 3.Have you gone through DIY projects?
+The reffered websites are as follows
+
+https://www.instructables.com/id/Robotic-Piano-Player/
+https://www.altpress.com/news/shimon-robot-music-band/
+https://www.instructables.com/id/Arduino-As-a-Piano/
+https://www.instructables.com/id/GuitarBot/
+http://guyhoffman.com/shimon-robotic-musician/
+ 
+
 
 # Table 1:  Information Collected by various sources 
   |Sl.no|Components/parts used |Mechanism /principle identified|Links|
