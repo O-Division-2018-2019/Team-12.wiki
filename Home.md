@@ -99,7 +99,7 @@ This drumming robot consists of two drumsticks controlled by an Arduino, and all
 
 image[2.5] robotic guitar
 
-https://i.pinimg.com/originals/ce/0f/54/ce0f54fa2e4d18fba1d437ebc5bf1081.jpg
+![](https://i.pinimg.com/originals/ce/0f/54/ce0f54fa2e4d18fba1d437ebc5bf1081.jpg)
 
 
 
