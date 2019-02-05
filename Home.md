@@ -184,9 +184,17 @@ Materials required
 
 ## 7.Observe in local market, online market, and various labs of the college and in and around your locality to find out relevant hints and ideas which can be helpful for your project. List out at least 5 such observations, for each observation give a brief description with images.
 
+ Online marketing:
+
  1. https://www.amazon.in/Enterprises-Musical-Robot-Lighting-Multi/dp/B074CK2NKX 
 
  2. https://www.flipkart.com/radhe-musical-robot/p/itmffs6augxhwnyz?pid=MTYF2HXX5ZMS2RTT&lid=LSTMTYF2HXX5ZMS2RTTK2J6J3&marketplace=FLIPKART&srno=b_1_32&otracker=browse&fm=organic&iid=c38644c6-c1ff-4ba8-91b3-be1802c38f6f.MTYF2HXX5ZMS2RTT.SEARCH
+
+ 3. https://rukminim1.flixcart.com/image/832/832/jdt4n0w0/musical-toy/r/t/t/musical-robot-radhe-original-imaf2ht4jfzavxvx.jpeg?q=70
+
+ 4. blob:https://web.whatsapp.com/8b4520d1-4168-4b21-b3dd-13f7994fe81d
+
+ 5. blob:https://web.whatsapp.com/adf4e8df-bdbb-4033-bab1-de25306efee2
 
 ## 8. Calculate cost estimation 
 
