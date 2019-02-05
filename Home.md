@@ -75,7 +75,7 @@ research is to have a robotic drummer accompany a professional human sitar playe
 
 ## 2. What are the existing solutions to the problem?
     Robot tabla 
-   ![](![t](https://user-images.githubusercontent.com/47130704/52281944-377f7580-2985-11e9-974b-117adac016d8.png))
+   ![](![t](https://user-images.githubusercontent.com/47130704/52281944-377f7580-2985-11e9-974b-117adac016d8.png)
 # Table 1:  Information Collected by various sources 
   |Sl.no|Components/parts used |84-11e9-94af-9ef43b26821c.jpg)Mechanism /principle identified|Links|
   |-----|----------------------|-------------------------------|-----| 
