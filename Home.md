@@ -75,7 +75,10 @@ research is to have a robotic drummer accompany a professional human sitar playe
 
 ## 2. What are the existing solutions to the problem?
    ![t](https://user-images.githubusercontent.com/47130704/52281944-377f7580-2985-11e9-974b-117adac016d8.png)  
-   image[2.1] Robot Tabla
+   image[2.1] Robot Tabla 
+
+   ![](https://robotliving.com/wp-content/uploads/flute01-179x300.jpg) 
+   image[2.2] Robot flute
 
  This concept was first tested using a simple prototype shown in fig 2.1 with three fingered hands allowing the production of a basic rhythm on the tabla.The prototype was controlled by a PLC to allow for faster development.  
 # Table 1:  Information Collected by various sources 
