@@ -75,8 +75,8 @@ research is to have a robotic drummer accompany a professional human sitar playe
 
 ## 2. What are the existing solutions to the problem?
     Robot tabla 
-   ![](https://ai2-s2-public.s3.amazonaws.com/figures/2017-08-08/4b1661e25037baf6cb2684af7d0f44f8aa0a3e1b/4-Figure4-1.png) 
-![win_20181021_17_00_27_pro](https://user-images.githubusercontent.com/47130852/52281480-4285d600-2984-11e9-94af-9ef43b26821c.jpg)
+   ![](https://ai2-s2-public.s3.amazonaws.com/figures/2017-08-08/4b1661e25037baf6cb2684af7d0f44f8aa0a3e1b/4-Figure4-1.png)
+![](https://www.bing.com/images/search?view=detailV2&ccid=GfZWyDFh&id=FC7D8345ED593CFE7BBEF28A628036484F8FF8FB&thid=OIP.GfZWyDFhK2_04CeEhpYlRAHaEL&mediaurl=https%3a%2f%2fatmelcorporation.files.wordpress.com%2f2015%2f10%2fguit.png%3fw%3d960&exph=478&expw=848&q=robot+musician+using+arduino&simid=608039223095397008&selectedIndex=1) 
 
 # Table 1:  Information Collected by various sources 
   |Sl.no|Components/parts used |Mechanism /principle identified|Links|
