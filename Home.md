@@ -19,13 +19,6 @@ in order to create expressive music.
 folk frame drums. Algorithms written towards “intelligent” machine musicianship are described. The final goal of this
 research is to have a robotic drummer accompany a professional human sitar player live in performance. 
 
-### Webpages related to the problem  
-     https://www.instructables.com/id/Arduino-Drum-Man/ 
-     https://www.instructables.com/id/How-to-make-a-RockBand-Guitar-playing-Robot/ 
-     https://makezine.com/projects/make-robotic-drum-using-arduino-uno/ 
-     https://arduino.stackexchange.com/questions/12228/beginner-arduino-project-drumming-robot 
-     https://www.freetronics.com.au/blogs/news/6597687-make-your-own-arduino-controlled-robotic-drum-kit#.XFHIlB7hWDY 
-     https://forum.arduino.cc/index.php?topic=404505.0 
 
 
    
@@ -41,5 +34,13 @@ research is to have a robotic drummer accompany a professional human sitar playe
   1. Tech Crunch > **"Play that funky music**", March 5,2014  
   2. NBC News > **"Robotic drumming prosthesis gives musician an extra hand**", March 5,2014  
   3. The New York Times > **"An environmental film festivals and high-tech music**", Feb 24,2014  
+
+### Webpages related to the problem  
+     https://www.instructables.com/id/Arduino-Drum-Man/ 
+     https://www.instructables.com/id/How-to-make-a-RockBand-Guitar-playing-Robot/ 
+     https://makezine.com/projects/make-robotic-drum-using-arduino-uno/ 
+     https://arduino.stackexchange.com/questions/12228/beginner-arduino-project-drumming-robot 
+     https://www.freetronics.com.au/blogs/news/6597687-make-your-own-arduino-controlled-robotic-drum-kit#.XFHIlB7hWDY 
+     https://forum.arduino.cc/index.php?topic=404505.0 
 
 
