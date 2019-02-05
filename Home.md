@@ -90,6 +90,8 @@ image[2.3] Robot violinist
  ![](https://i1.wp.com/cdn.makezine.com/uploads/2007/12/violinrobot1.jpg?zoom=1.25&resize=399%2C441) 
 
 
+image[2.4} Saxophone robot 
+![](http://www.takanishi.mech.waseda.ac.jp/top/research/music/saxophone/was_2/img/WAS-2.jpg)
 
 # Table 1:  Information Collected by various sources 
   |Sl.no|Components/parts used |Mechanism /principle identified|Links|
