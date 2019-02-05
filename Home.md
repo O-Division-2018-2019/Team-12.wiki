@@ -82,5 +82,5 @@ research is to have a robotic drummer accompany a professional human sitar playe
   |2| DC motor |electrical machine which converts electrical energy into mechanical energy Chassis |www.electronics-tutorials.com| 
   |3| Servo motor| A servo motor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration|www.freetronics.com.| 
   |4| Stepper motors|  Motors with a special arrangement of coils that allows you to turn a fraction of a degree by sending a pulses to the motor.|www.freetronics.com|
-|5|Stepper motor driver ULN2003|This IC comes in handy when we need to drive high current loads using digital logic circuits like arduino|https://www.theengineeringprojects.com |
+|5|Stepper motor driver ULN2003|This IC comes in handy when we need to drive high current loads using digital logic circuits like arduino|www.theengineeringprojects.com |
   |6| Circuit Board| Base plate insulating material separated from the conductive copper foil surface layer.|www.techopedia.com | 
