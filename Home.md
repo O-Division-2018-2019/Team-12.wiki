@@ -73,16 +73,23 @@ research is to have a robotic drummer accompany a professional human sitar playe
      https://www.freetronics.com.au/blogs/news/6597687-make-your-own-arduino-controlled-robotic-drum-kit#.XFHIlB7hWDY 
      https://forum.arduino.cc/index.php?topic=404505.0 
 
-## 2. What are the existing solutions to the problem?
-   ![t](https://user-images.githubusercontent.com/47130704/52281944-377f7580-2985-11e9-974b-117adac016d8.png)  
-   image[2.1] Robot Tabla 
+## 2. What are the existing solutions to the problem? 
+image[2.1] Robot Tabla 
+   
+ ![t](https://user-images.githubusercontent.com/47130704/52281944-377f7580-2985-11e9-974b-117adac016d8.png)  
+     This concept was first tested using a simple prototype shown in fig 2.1 with three fingered hands allowing the production of a basic rhythm on the tabla.The prototype was controlled by a PLC to allow for faster development.  
 
- This concept was first tested using a simple prototype shown in fig 2.1 with three fingered hands allowing the production of a basic rhythm on the tabla.The prototype was controlled by a PLC to allow for faster development.  
+image[2.2] Robot flute 
 
-   ![](https://robotliving.com/wp-content/uploads/flute01-179x300.jpg) 
-   image[2.2] Robot flute
-
+   ![](https://robotliving.com/wp-content/uploads/flute01-179x300.jpg)  
+    
 The robot is playing a musical instrument by the mechanism similar to human.The air sent off by lungs is sent to vocal chords and gives the expression of the vibrato. It was difficult to install the force sensor of cylinder shaped pin by development with area to place force sensor. It became possible to place 4 force sensors in lip unit.
+
+image[2.3] Robot violinist
+
+ ![](https://i1.wp.com/cdn.makezine.com/uploads/2007/12/violinrobot1.jpg?zoom=1.25&resize=399%2C441) 
+
+
 
 # Table 1:  Information Collected by various sources 
   |Sl.no|Components/parts used |Mechanism /principle identified|Links|
