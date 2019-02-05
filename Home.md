@@ -78,7 +78,7 @@ research is to have a robotic drummer accompany a professional human sitar playe
   |Sl.no|Components/parts used |Mechanism /principle identified|Links|
   |-----|----------------------|-------------------------------|-----| 
   ||Electronics/Mechanical||| 
-  |1|Arduino mega | Arduino is an open source microcontroller which can be programmed , erased and reprogrammed at any instant of time.It can interact with sensors and actuators based on simple microcontroller boards.|www.forum.arduino.cc| 
+  |1|Arduino mega | Arduino is an open source microcontroller which can be programmed , |www.forum.arduino.cc| 
   |2| DC motor|A motor is an electrical machine which converts electrical energy into mechanical energy Chassis |https://www.electronics-tutorials.ws/io/io_7.html| 
   |3| Servo motor| A servo motor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration|https://www.freetronics.com.au/products/sub-micro-servo-motor| 
   |4| Stepper motors| This is a type of motors with a special arrangement of coils that allows you to turn a fraction of a degree by sending a pulses to the motor.|https://www.freetronics.com.au/blogs/news/8356831-introduction-to-stepper-motors|
