@@ -6,8 +6,8 @@ In order to design and build a musical robot, one must obtain a myriad of crucia
 From programming microcontrollers, to programming real-time system code, to using motors, gears and solenoids in conjunction with sensor technology while still having an artistic mind about the look, feel, transportability of the devices being designed, and most importantly, the acoustics and agility for sound making
 in order to create expressive music.
 ## 1. What Kind of information sources are to be searched?
- 
-**Youtube Videos**
+### Youtube
+
 ![untitled](https://user-images.githubusercontent.com/47130704/52259298-4136b800-2948-11e9-8476-8127a92fab7a.png) 
 image[1].
  **Xylophone Robot**  
@@ -80,7 +80,7 @@ research is to have a robotic drummer accompany a professional human sitar playe
   ||Electronics/Mechanical||| 
   |1|Arduino mega | Arduino is an open source microcontroller which can be programmed |www.forum.arduino.cc| 
   |2| DC motor |electrical machine which converts electrical energy into mechanical energy Chassis |www.electronics-tutorials.com| 
-  |3| Servo motor| A servo motor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration|www.freetronics.com.| 
+  |3| Servo motor| A servo motor is a actuator that allows for precise control of angular or linear position, velocity and acceleration|www.freetronics.com.| 
   |4| Stepper motors|  Motors with a special arrangement of coils that allows you to turn a fraction of a degree by sending a pulses to the motor.|www.freetronics.com|
-|5|Stepper motor driver ULN2003|This IC comes in handy when we need to drive high current loads using digital logic circuits like arduino|www.theengineeringprojects.com |
+|5|Stepper motor driver ULN2003| to drive high current loads using digital logic circuits like arduino|www.theengineeringprojects.com |
   |6| Circuit Board| Base plate insulating material separated from the conductive copper foil surface layer.|www.techopedia.com | 
