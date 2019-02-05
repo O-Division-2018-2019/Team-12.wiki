@@ -85,24 +85,26 @@ image[2.2] Robot flute
     
 The robot is playing a musical instrument by the mechanism similar to human.The air sent off by lungs is sent to vocal chords and gives the expression of the vibrato. It was difficult to install the force sensor of cylinder shaped pin by development with area to place force sensor. It became possible to place 4 force sensors in lip unit.
 
-image[2.3] Robot violinist
+## 3.Have you gone through DIY projects?
+
+image[3.1] Robot violinist
 
  ![](https://i1.wp.com/cdn.makezine.com/uploads/2007/12/violinrobot1.jpg?zoom=1.25&resize=399%2C441)  
 
 This image introduces a violin playing robot that imitates the playing technique of human.A violinist learns how to play through an endless practice . A bowing velocity, bowing force, and sound point are important factors in determining the sound quility. Fast Fourier transform is used to convert the played sound using a 32-bit microntroller and then the result is compared to natural is frequency of the string. 
 
-image[2.4] robotic drum
+image[3.2] robotic drum
 
 ![](https://i.ytimg.com/vi/13lp3OkpRu4/hqdefault.jpg)
 
 This drumming robot consists of two drumsticks controlled by an Arduino, and all of the beats will be written directly into the software of the Arduino. The drivetrain operating the drumsticks functions by turning a spindle/driveshaft which pulls a string that draws the drumstick down to the surface for a strike. After the strike, a return spring will draw the drumstick up while unwinding the spindle to be ready for another strike. The motors are turned on and off by the Arduino via TIP120 transistors and powered by 6-volt lantern batteries wired in series to 12-volts
 
-image[2.5] robotic guitar
+image[3.3] robotic guitar
 
 ![](https://i.pinimg.com/originals/ce/0f/54/ce0f54fa2e4d18fba1d437ebc5bf1081.jpg)
 
 The Robot Guitar appears to have the standard four knobs for individual pickup volume and tone controls; however, in place of the bridge pickup tone knob, there is the Master Control Knob (MCK). The control functions like a “push-pull” knob: when in the down position, it functions like a standard control. When in the up position, however, the MCK is what coordinates the automatic tuning for the guitar by sending the information and power to the neck PCB through the strings. Then the PCB activates the robot tuners by contact.
-## 3.Have you gone through DIY projects?
+
 The reffered websites are as follows
 
 1.https://www.instructables.com/id/Robotic-Piano-Player/ 
