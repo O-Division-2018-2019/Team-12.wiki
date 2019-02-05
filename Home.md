@@ -137,9 +137,9 @@ The reffered websites are as follows
 14.https://www.freetronics.com.au/blogs/news/6597687-make-your-own-arduino-controlled-robotic-drum-kit#.XFHIlB7hWDY
 
  
+## 4.What all components & sub-components do you feel are needed for your project? List out each component with details you have found out (details can include working principle, constructions, interaction aspects).
 
-
-# Table 1:  Information Collected by various sources 
+ Table [4.1]:  Information Collected by various sources 
   |Sl.no|Components/parts used |Mechanism /principle identified|Links|
   |-----|----------------------|-------------------------------|-----| 
   ||Electronics/Mechanical||| 
