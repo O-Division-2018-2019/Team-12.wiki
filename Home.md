@@ -87,7 +87,9 @@ The robot is playing a musical instrument by the mechanism similar to human.The 
 
 image[2.3] Robot violinist
 
- ![](https://i1.wp.com/cdn.makezine.com/uploads/2007/12/violinrobot1.jpg?zoom=1.25&resize=399%2C441) 
+ ![](https://i1.wp.com/cdn.makezine.com/uploads/2007/12/violinrobot1.jpg?zoom=1.25&resize=399%2C441)  
+
+This image introduces a violin playing robot that imitates the playing technique of human.A violinist learns how to play through an endless practice . A bowing velocity, bowing force, and sound point are important factors in determining the sound quility. Fast Fourier transform is used to convert the played sound using a 32-bit microntroller and then the result is compared to natural is frequency of the string. 
 
 
 image[2.4} Saxophone robot 
