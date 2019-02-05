@@ -160,14 +160,24 @@ The reason to build a robotic drum is because it is plain super-awesome. It keep
 
 Materials required
 
-1.Drum set
-2.Drum stick
-3.Arduino uno
-4.Arduino motor shield
-5.18 AWG speaker wire
-6.7 port speaker wire
-7.power strip
-8.Drum brackets
-9.cymbal brackets
-10.cymbal brackets circle spacer
+1.Drum set 
+
+2.Drum stick 
+
+3.Arduino uno 
+
+4.Arduino motor shield 
+
+5.18 AWG speaker wire 
+
+6.7 port speaker wire 
+
+7.power strip 
+
+8.Drum brackets 
+
+9.cymbal brackets 
+
+10.cymbal brackets circle spacer 
+
 11.kick drum brackets
