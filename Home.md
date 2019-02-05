@@ -74,7 +74,7 @@ research is to have a robotic drummer accompany a professional human sitar playe
      https://forum.arduino.cc/index.php?topic=404505.0 
 
 2. What are the existing solutions to the problem? 
-   Robot tabla 
+    Robot tabla 
    ![](https://ai2-s2-public.s3.amazonaws.com/figures/2017-08-08/4b1661e25037baf6cb2684af7d0f44f8aa0a3e1b/4-Figure4-1.png) 
 
 # Table 1:  Information Collected by various sources 
