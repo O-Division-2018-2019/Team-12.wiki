@@ -74,9 +74,10 @@ research is to have a robotic drummer accompany a professional human sitar playe
      https://forum.arduino.cc/index.php?topic=404505.0 
 
 ## 2. What are the existing solutions to the problem?
-   (https://user-images.githubusercontent.com/47130704/52281944-377f7580-2985-11e9-974b-117adac016d8.png)  
+   ![t](https://user-images.githubusercontent.com/47130704/52281944-377f7580-2985-11e9-974b-117adac016d8.png)  
    image[2.1] Robot Tabla
-This concept was first tested using a simple prototype shown in fig 2.1 with three fingered hands allowing the production of a basic rhythm on the tabla.The prototype was controlled by a PLC to allow for faster development.  
+
+ This concept was first tested using a simple prototype shown in fig 2.1 with three fingered hands allowing the production of a basic rhythm on the tabla.The prototype was controlled by a PLC to allow for faster development.  
 # Table 1:  Information Collected by various sources 
   |Sl.no|Components/parts used |Mechanism /principle identified|Links|
   |-----|----------------------|-------------------------------|-----| 
