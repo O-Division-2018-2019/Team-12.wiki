@@ -180,4 +180,15 @@ Materials required
 
 10.cymbal brackets circle spacer 
 
-11.kick drum brackets
+11.kick drum brackets 
+
+ 8. Calculate cost estimation 
+
+|Sl. no.|Parts|Cost|
+|-------|-----|----|
+|1|Arduino & USB|920|
+|2|Stepper motor|235|
+|3|Servo motor|190|
+|4|Motor driver|220|
+|5|Other components|400|
+|**Total**|**1965**|
