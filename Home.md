@@ -101,12 +101,7 @@ image[2.5] robotic guitar
 
 ![](https://i.pinimg.com/originals/ce/0f/54/ce0f54fa2e4d18fba1d437ebc5bf1081.jpg)
 
-The Robot Guitar appears to have the standard four knobs for individual pickup volume and tone controls; however, in place of the bridge pickup tone knob, there is the Master Control Knob (MCK).[8] The control functions like a “push-pull” knob: when in the down position, it functions like a standard control. When in the up position, however, the MCK is what coordinates the automatic tuning for the guitar by sending the information and power to the neck PCB through the strings. Then the PCB activates the robot tuners by contact.[8]
-
-Users can choose from seven factory presets for tunings, six of which are editable.[7] Each tuning can be returned to "standard" tuning of A (440 Hz) by simply pulling up on the MCK knob, and strumming the strings lightly.
-
-
-
+The Robot Guitar appears to have the standard four knobs for individual pickup volume and tone controls; however, in place of the bridge pickup tone knob, there is the Master Control Knob (MCK). The control functions like a “push-pull” knob: when in the down position, it functions like a standard control. When in the up position, however, the MCK is what coordinates the automatic tuning for the guitar by sending the information and power to the neck PCB through the strings. Then the PCB activates the robot tuners by contact.
 
 # Table 1:  Information Collected by various sources 
   |Sl.no|Components/parts used |Mechanism /principle identified|Links|
