@@ -157,3 +157,17 @@ The reffered websites are as follows
   _Arduino-Controlled Robotic Drum_ 
 ![](https://cdn.instructables.com/FVQ/6P0Y/H5TUAQTU/FVQ6P0YH5TUAQTU.LARGE.jpg) 
 The reason to build a robotic drum is because it is plain super-awesome. It keeps a beat like clockwork. You can slow down and speed up any drum beat with precision and ease. It can even play things a real human drummer could never do.
+
+Materials required
+
+1.Drum set
+2.Drum stick
+3.Arduino uno
+4.Arduino motor shield
+5.18 AWG speaker wire
+6.7 port speaker wire
+7.power strip
+8.Drum brackets
+9.cymbal brackets
+10.cymbal brackets circle spacer
+11.kick drum brackets
