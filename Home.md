@@ -93,7 +93,7 @@ This image introduces a violin playing robot that imitates the playing technique
 
 image[2.4] robotic drum
 
-https://i.ytimg.com/vi/13lp3OkpRu4/hqdefault.jpg
+![](https://i.ytimg.com/vi/13lp3OkpRu4/hqdefault.jpg)
 
 
 
