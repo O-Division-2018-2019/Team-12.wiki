@@ -78,9 +78,9 @@ research is to have a robotic drummer accompany a professional human sitar playe
   |Sl.no|Components/parts used |Mechanism /principle identified|Links|
   |-----|----------------------|-------------------------------|-----| 
   ||Electronics/Mechanical||| 
-  |1|Arduino mega | Arduino is an open source microcontroller which can be programmed , |www.forum.arduino.cc| 
-  |2| DC motor|A motor is an electrical machine which converts electrical energy into mechanical energy Chassis |https://www.electronics-tutorials.ws/io/io_7.html| 
-  |3| Servo motor| A servo motor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration|https://www.freetronics.com.au/products/sub-micro-servo-motor| 
-  |4| Stepper motors| This is a type of motors with a special arrangement of coils that allows you to turn a fraction of a degree by sending a pulses to the motor.|https://www.freetronics.com.au/blogs/news/8356831-introduction-to-stepper-motors|
-|5|Stepper motor driver ULN2003|This IC comes in handy when we need to drive high current loads using digital logic circuits like arduino|https://www.theengineeringprojects.com/2017/06/introduction-to-uln2003.html |
-  |6| Circuit Board|The working principle of the circuit board is: the base plate insulating material is separated from the conductive copper foil surface layer.|https://www.techopedia.com/definition/6478/circuit-board | 
+  |1|Arduino mega | Arduino is an open source microcontroller which can be programmed |www.forum.arduino.cc| 
+  |2| DC motor |electrical machine which converts electrical energy into mechanical energy Chassis |www.electronics-tutorials.com| 
+  |3| Servo motor| A servo motor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration|www.freetronics.com.| 
+  |4| Stepper motors|  Motors with a special arrangement of coils that allows you to turn a fraction of a degree by sending a pulses to the motor.|www.freetronics.com|
+|5|Stepper motor driver ULN2003|This IC comes in handy when we need to drive high current loads using digital logic circuits like arduino|https://www.theengineeringprojects.com |
+  |6| Circuit Board| Base plate insulating material separated from the conductive copper foil surface layer.|www.techopedia.com | 
