@@ -74,10 +74,10 @@ research is to have a robotic drummer accompany a professional human sitar playe
      https://forum.arduino.cc/index.php?topic=404505.0 
 
 ## 2. What are the existing solutions to the problem?
-   ![t](https://user-images.githubusercontent.com/47130704/52281944-377f7580-2985-11e9-974b-117adac016d8.png) 
+   ![t](https://user-images.githubusercontent.com/47130704/52281944-377f7580-2985-11e9-974b-117adac016d8.png)  
    image[2.1] Robot Tabla
 # Table 1:  Information Collected by various sources 
-  |Sl.no|Components/parts used |84-11e9-94af-9ef43b26821c.jpg)Mechanism /principle identified|Links|
+  |Sl.no|Components/parts used |Mechanism /principle identified|Links|
   |-----|----------------------|-------------------------------|-----| 
   ||Electronics/Mechanical||| 
   |1|Arduino mega | Arduino is an open source microcontroller which can be programmed |www.forum.arduino.cc| 
