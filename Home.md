@@ -93,7 +93,9 @@ This image introduces a violin playing robot that imitates the playing technique
 
 
 image[2.4} Saxophone robot 
-![](http://www.takanishi.mech.waseda.ac.jp/top/research/music/saxophone/was_2/img/WAS-2.jpg)
+![](http://www.takanishi.mech.waseda.ac.jp/top/research/music/saxophone/was_2/img/WAS-2.jpg) 
+
+
 
 # Table 1:  Information Collected by various sources 
   |Sl.no|Components/parts used |Mechanism /principle identified|Links|
