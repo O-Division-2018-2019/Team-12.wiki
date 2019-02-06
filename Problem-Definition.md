@@ -31,7 +31,7 @@ Prepare a list of design objectives priority among various is set through a tech
 |**Ease of use**|***|0|1|1|2|
 |**affordable**|1|***|1|1|3|
 |**portable**|0|0|***|1|1|
-|**Durable**|0|0|***|0|0|
+|**Durable**|0|0|0|***|0|
 
 
 Rank the objectives in order of decreasing value of  importance in the list is 
