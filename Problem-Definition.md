@@ -1,11 +1,11 @@
-### Designers: Vidyashree ,Shridhatha
+### Designers: Vidyashree ,Shridatha
 ### Clients: Soumya,Vinay 
 
 |sl. no.|Questions such as|Requirements| OFC|
 |-------|-----------------|------------|----|
-|1|Which instrument you want to play?|It should play drum|O|
+|1|Which instrument you want to play?|It should play drum|C|
 |2|What other features do you want to add?|It should be user friendly|O|
-|3|what should be the durability of your product?|It should work for few years|O|
+|3|what should be the durability of your product?|Long time usage is required|O|
 |4|What should be the size of robot?|It should be portable and compact|O|
 |5|What material to be used to built the robot?|Materials with light weight should be used|O|
 |6|How many instruments simulateneously you want to play?|Robot should play two instruments|C|
@@ -26,10 +26,10 @@
 ### 1.2 Prioritize the identified design objectives 
 Prepare a list of design objectives priority among various is set through a technique called Pairwise Comparision Chart (PCC)
 
-|Objectives|Ease of use|affordable|portable|Durable|Score| 
+|_Objectives_|Ease of use|affordable|portable|Durable|Score| 
 |----------|-----------|------------|---------|-----------------|------|
 |**Ease of use**|***|0|1|1|2|
-|**affordable **|1|***|1|1|3|
+|**affordable**|1|***|1|1|3|
 |**portable**|0|0|***|1|1|
 |**Durable**|0|0|***|0|0|
 
@@ -45,12 +45,12 @@ Based on the information gathered through interaction with client, initial surve
  
  _Problem Definition version 1.1_  
 ### Objectives:- 
- Design a robotic drum for upcoming event to entertain audience which is durable ,portable and compact made up of light weight materials
+ Design a robotic musician for upcoming event to entertain audience which is durable,portable.Also it should be compact and made up of light weight materials.
 
 ### Establish functions 
-1. The robot should record the beats 
+1. The robot should record the music 
 2. The robot should store the recordings.
-3. The robot should contain equiliser. 
+3. The robot should contain equilizer. 
 
 ### 1.2 Identify Constraints 
   Cost should not exceed 2500rs 
