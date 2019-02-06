@@ -6,6 +6,7 @@ In order to design and build a musical robot, one must obtain a myriad of crucia
 From programming microcontrollers, to programming real-time system code, to using motors, gears and solenoids in conjunction with sensor technology while still having an artistic mind about the look, feel, transportability of the devices being designed, and most importantly, the acoustics and agility for sound making
 in order to create expressive music. 
 
+
 ## 1. What Kind of information sources are to be searched?
 ### Youtube Videos
 
