@@ -12,7 +12,7 @@
 |7|In how many days should the robot get ready?|within 45 days it should be completed|C|
 |8|What should be the price?|price should not exceed 2500RS|C|
 |9|How many minutes do you want the robot to perform?|Robot should perform 15 minutes|C|
-|10|Do you want to record while playing?|Recording is not needed|F|
+|10|Do you want to record while playing?|yes,we want the robot to record the music|F|
 |11|Do you want equilizer?|LED's are required along with equilizer|F|
 |12|Should your robot be mobile or standstill?|It should rotate 360|F|
 |13|Do you want your robot to look like human?|Yes it should have hands to beat drum|F|
@@ -53,7 +53,7 @@ Based on the information gathered through interaction with client, initial surve
 3. The robot should contain equilizer. 
 
 ### 1.2 Identify Constraints 
-  Cost should not exceed 2500Rs 
+  Cost should not exceed 2500 Rs 
   Robot construction should be done within 45 days
   Robot should not play more than 15 minutes 
 
