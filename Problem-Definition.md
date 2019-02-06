@@ -16,7 +16,9 @@
 |11|Do you want equilizer?|LED's are required along with equilizer|F|
 |12|Should your robot be mobile or standstill?|It should rotate 360|F|
 |13|Do you want your robot to look like human?|Yes it should have hands to beat drum|F|
-|14|Do you want your robot to dance along with beats?|No it is not required|F|
+|14|Do you want your robot to dance along with beats?|No it is not required|F| 
+
+**(O-Objectives,F-functions,C-constraints)**
  
 
 
