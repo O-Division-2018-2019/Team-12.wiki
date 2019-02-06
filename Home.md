@@ -158,7 +158,7 @@ Materials required
 
 2.Tweaklabs : Over exploration lab, KLE Technological University campus, Hubli
 
-3.Core Technologies : Near court circle, Dharwad
+3.Sunil electronics : Durgadbail
 
   Online market places:
 
