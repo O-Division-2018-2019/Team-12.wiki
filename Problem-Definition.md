@@ -19,18 +19,24 @@
 |14|Do you want your robot to dance along with beats?|Establish Functions| 
 
 ### Obtain the information through basic survey and customer interaction and arrive at requirements.  
+|Sl. no|Answers|
+|------|-------|
 |1|It should play drum| 
 |2|It should have equiliser and it should rotate| 
 |3|It should work for few years| 
 |4|It should be portable and compact| 
-|5|
+|5|Robot material should be PVC and steel|
+|6|Robot should play two instruments|
+|7|within 45 days it should be completed|
+|8|Robot should perform 15 minutes|
+|9|Recording is not needed|
+|10|LED's are required along with equiliser|
+|11|It should rotate 360|
+|12|Yes it should have hands to beat drum|
+|13|No it is not required|
 
 
-|Based on client's need robot should perform different instruments|Robot should play instruments like Guitar,Drum|
-|Based on client's need robot should be standstill|Robot should be placed in stand|
-|According to client the robot should be operated for 15 miutes|Robot should function for 15 minutes not less than that|
-|According to client need Beats should be recorded|Recorder with memory storage|
-|Based on client's need price should not exceed 2500|design robot within price of 2500rs|
+
 
 ### 1.1 Identify client's objectives
 
