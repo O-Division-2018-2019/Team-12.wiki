@@ -4,7 +4,7 @@
 |sl. no.|Questions such as|Requirements| OFC|
 |-------|-----------------|------------|----|
 |1|Which instrument you want to play?|It should play drum|O|
-|2|What other features do you want to add?|It should have equiliser and it should rotate|O|
+|2|What other features do you want to add?|It should be user friendly|O|
 |3|what should be the durability of your product?|It should work for few years|O|
 |4|What should be the size of robot?|It should be portable and compact|O|
 |5|What material to be used to built the robot?|Materials with light weight should be used|O|
@@ -16,7 +16,7 @@
 |11|Do you want equilizer?|LED's are required along with equilizer|F|
 |12|Should your robot be mobile or standstill?|It should rotate 360|F|
 |13|Do you want your robot to look like human?|Yes it should have hands to beat drum|F|
-|14|Do you want your robot to dance along with beats?|Establish Functions| No it is not required|F|
+|14|Do you want your robot to dance along with beats?|No it is not required|F|
  
 
 
@@ -24,18 +24,18 @@
 ### 1.2 Prioritize the identified design objectives 
 Prepare a list of design objectives priority among various is set through a technique called Pairwise Comparision Chart (PCC)
 
-|Objectives|Less weight|minimum cost|Less Time|Durable|Score| 
+|Objectives|Ease of use|affordable|portable|Durable|Score| 
 |----------|-----------|------------|---------|-----------------|------|
-|**Less weight**|***|0|1|1|2|
-|**minimum cost**|1|***|1|1|3|
-|**Less Time**|0|0|***|1|1|
+|**Ease of use**|***|0|1|1|2|
+|**affordable **|1|***|1|1|3|
+|**portable**|0|0|***|1|1|
 |**Durable**|0|0|***|0|0|
 
 
 Rank the objectives in order of decreasing value of  importance in the list is 
-1. Min. Cost
-2. less Weight
-3. less Time
+1. Affordable
+2. Ease of use
+3. Portable
 4. Durable
 
 
@@ -43,22 +43,23 @@ Based on the information gathered through interaction with client, initial surve
  
  _Problem Definition version 1.1_  
 ### Objectives:- 
- Design a robotic drum for upcoming event to entertain audience which is durable ,portable and compact made up of PVC and steel 
+ Design a robotic drum for upcoming event to entertain audience which is durable ,portable and compact made up of light weight materials
 
 ### Establish functions 
 1. The robot should record the beats 
 2. The robot should store the recordings.
 3. The robot should contain equiliser. 
 
+### 1.2 Identify Constraints 
+  Cost should not exceed 2500rs 
+  Robot construction should be done within 45 days
+  Robot should not play more than 15 minutes 
 
 _Problem definition version 1.2_ 
 
- Design a robotic drum for upcoming event to entertain audience which is durable ,portable and compact made up of PVC and steel with features like equliser and rotatable and should be like human in appearnace.
+ Design a robotic drum for upcoming event to entertain audience which is durable ,portable and compact and the project cost should not exceed 2500RS and project should be completed within 45 days
 
-### 1.3 Identify Constraints 
-  Cost should not exceed 2500rs 
-  Robot construction should be done within 45 days
-  Robot should not play more than 15 minutes
+
 
 _Problem definition version 1.3_  
  Design a robotic drum within 45 days with human like apperance for upcoming event to entertain audience for 15 minutes with features like equliser and rotatablility .The max cost should not exceed 2500RS
