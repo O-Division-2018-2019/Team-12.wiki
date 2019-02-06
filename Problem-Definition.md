@@ -1,13 +1,13 @@
 ### Designers: Vidyashree ,Shridatha
-### Clients: Soumya,Vinay 
+### Clients: Soumya, Vinay 
 
 |sl. no.|Questions such as|Requirements| OFC|
 |-------|-----------------|------------|----|
-|1|Which instrument you want to play?|It should play drum|C|
-|2|What other features do you want to add?|It should be user friendly|O|
-|3|what should be the durability of your product?|Long time usage is required|O|
-|4|What should be the size of robot?|It should be portable and compact|O|
-|5|What material to be used to built the robot?|Materials with light weight should be used|O|
+|1|What other features do you want to add?|It should be user friendly|O|
+|2|what should be the durability of your product?|Long time usage is required|O|
+|3|What should be the size of robot?|It should be portable and compact|O|
+|4|What material to be used to built the robot?|Materials with light weight should be used|O|
+|5|Which instrument you want to play?|It should play drum|C|
 |6|How many instruments simulateneously you want to play?|Robot should play two instruments|C|
 |7|In how many days should the robot get ready?|within 45 days it should be completed|C|
 |8|What should be the price?|price should not exceed 2500RS|C|
@@ -53,13 +53,13 @@ Based on the information gathered through interaction with client, initial surve
 3. The robot should contain equilizer. 
 
 ### 1.2 Identify Constraints 
-  Cost should not exceed 2500rs 
+  Cost should not exceed 2500Rs 
   Robot construction should be done within 45 days
   Robot should not play more than 15 minutes 
 
 _Problem definition version 1.2_ 
 
- Designed robotic drum for upcoming event to entertain audience should be durable ,portable,compact,and made up of light weight materials. The project cost should not exceed 2500RS,it should play atleast for 15 minutes and project should be completed within 45 days
+ Design a robotic drum for upcoming event to entertain audience should be durable ,portable,compact,and made up of light weight materials. The project cost should not exceed 2500RS,it should play atleast for 15 minutes and project should be completed within 45 days
 
 
 
