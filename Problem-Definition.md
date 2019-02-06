@@ -7,7 +7,7 @@
 |2|what should be the durability of your product?|Long time usage is required|O|
 |3|What should be the size of robot?|It should be portable and compact|O|
 |4|What material to be used to built the robot?|Materials with light weight should be used|O|
-|5|Which instrument you want to play?|It should play drum|C|
+|5|Which instrument you want to play?|It should play atleast more than one instrument|C|
 |6|How many instruments simulateneously you want to play?|Robot should play two instruments|C|
 |7|In how many days should the robot get ready?|within 45 days it should be completed|C|
 |8|What should be the price?|price should not exceed 2500RS|C|
@@ -64,4 +64,4 @@ _Problem definition version 1.2_
 
 
 _Problem definition version 1.3_  
- Design a robotic drum within 45 days with human like apperance for upcoming event to entertain audience for 15 minutes with features like equliser and rotatablility .The max cost should not exceed 2500RS.
+ Design a robotic drum within 45 days,with light weight materials having human like appearance for upcoming event to entertain audience for 15 minutes with features like equilizer and rotatablility .The max cost should not exceed 2500 RS.
