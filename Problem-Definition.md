@@ -4,14 +4,15 @@
 |Questions such as|This question helps the designer to|
 |-----------------|-----------------------------------|
 |Which instrument you want to play?||
-|Should your robot be mobile or standstill?|Client's objectives|
+|What other features do you want to add?|Client's objectives|
 |How many instruments simulateneously you want to play?||
 |In how many days should the robot get ready?|||
 |What should be the price?||
 |What should be the size of robot?||
 |How many minutes do you want the robot to perform?|Constraints|
 |Do you want to record while playing?||
-|Do you want equilizer?||
+|Do you want equilizer?|
+|Should your robot be mobile or standstill?|
 |Do you want your robot to look like human?||
 |Do you want your robot to dance along with beats?|Establish Functions| 
 
