@@ -40,38 +40,6 @@ image[4].**Robotic Piano Player**
 Made a simple robotic one finger piano plinker using two servos, Arduino Uno, some aluminum flashing and a fishing pole for the sliding rails. You get a gold star if you can identify the ditties it plays. You probably have to be an old person like me to know a couple of them
 
 
-### Articles related 
-1. https://www.electronicspecifier.com/robotics/the-robot-musicians  
- A partnership between the Orchestra and The University of Manchester’s School of Electrical and Electronic Engineering, where Green is a Senior Lecturer, was formed. The aim was to develop a completely new, electronically controlled, acoustic instrument for use with schoolchildren and people with dementia. The instrument would enable children and dementia patients to participate in creating music, allowing them to get involved with writing and devising, alongside the Halle orchestra.Designed and built by the University’s technical apprentices, the **Halléoojamaflipaphone** was the first new musical instrument to be completed. A combination of tubular bells, zither, shakers, drums, cymbals and woodblocks, all controlled from a laptop, the _Haleoojamaflipaphone_ can play anything from Beethoven to hip hop.
-
-2.https://www.researchgate.net/publication/228798965_Integrating_hyperinstruments_musical_robots_machine_musicianship_for_North_Indian_classical_music  
- Integrating hyperinstruments, musical robots & machine musicianship for North Indian classical music.This describes a system enabling a human to perform music with a robot in real-time, in the context of North Indian classical music. Modify a traditional acoustic sitar into a hyperinstrument in order to capture performance gestures for musical analysis. A custom built four-armed robotic Indian drummer was built using a microchip, solenoids, aluminum and
-folk frame drums. Algorithms written towards “intelligent” machine musicianship are described. The final goal of this
-research is to have a robotic drummer accompany a professional human sitar player live in performance. 
-
-
-
-   
-      
-### Publications
-  1. Bretan M and Weinberg G > **"**A survey of Robotic Musicianship** "**  
-  2. Cicconet M,Bretan M and Weinberg G(2012) >**" Visual cues-based anticipation for percussionist-robot interaction**"  
-  3. Hoffman G, Weinberg G >**"Interactive improvisation with a robotic marimba player** ", Journal Autonomous robots,vol. 31,Springer press 2011  
-  4. Hoffman G,Weinberg G > **"Gesture-based Human-robot jazz improvisation**", Extended Abstract in the proceedings of ICML 11,Seattle,USA,2011 
-  5. Gopinath D and Weinberg G > **"A generative physical model approach for enhancing the stroke pallette for robotic drummers**", Arxiv,2016  
-  6. Bretan M,Gopinath D,Muliins P,Weinberg G > **"A robotic prosthesis for an amputee drummer**"  
-### Press 
-  1. Tech Crunch > **"Play that funky music**", March 5,2014  
-  2. NBC News > **"Robotic drumming prosthesis gives musician an extra hand**", March 5,2014  
-  3. The New York Times > **"An environmental film festivals and high-tech music**", Feb 24,2014  
-
-### Refrence:
-     https://www.instructables.com/id/Arduino-Drum-Man/ 
-     https://www.instructables.com/id/How-to-make-a-RockBand-Guitar-playing-Robot/ 
-     https://makezine.com/projects/make-robotic-drum-using-arduino-uno/ 
-     https://arduino.stackexchange.com/questions/12228/beginner-arduino-project-drumming-robot 
-     https://www.freetronics.com.au/blogs/news/6597687-make-your-own-arduino-controlled-robotic-drum-kit#.XFHIlB7hWDY 
-     https://forum.arduino.cc/index.php?topic=404505.0 
 
 ## 2. What are the existing solutions to the problem? 
 image[2.1] Robot Tabla 
@@ -221,3 +189,37 @@ Materials required
 |4|Motor driver|220|
 |5|Other components|400|
 |**Total**|**1965**|
+  
+
+### Articles related 
+1. https://www.electronicspecifier.com/robotics/the-robot-musicians  
+ A partnership between the Orchestra and The University of Manchester’s School of Electrical and Electronic Engineering, where Green is a Senior Lecturer, was formed. The aim was to develop a completely new, electronically controlled, acoustic instrument for use with schoolchildren and people with dementia. The instrument would enable children and dementia patients to participate in creating music, allowing them to get involved with writing and devising, alongside the Halle orchestra.Designed and built by the University’s technical apprentices, the **Halléoojamaflipaphone** was the first new musical instrument to be completed. A combination of tubular bells, zither, shakers, drums, cymbals and woodblocks, all controlled from a laptop, the _Haleoojamaflipaphone_ can play anything from Beethoven to hip hop.
+
+2.https://www.researchgate.net/publication/228798965_Integrating_hyperinstruments_musical_robots_machine_musicianship_for_North_Indian_classical_music  
+ Integrating hyperinstruments, musical robots & machine musicianship for North Indian classical music.This describes a system enabling a human to perform music with a robot in real-time, in the context of North Indian classical music. Modify a traditional acoustic sitar into a hyperinstrument in order to capture performance gestures for musical analysis. A custom built four-armed robotic Indian drummer was built using a microchip, solenoids, aluminum and
+folk frame drums. Algorithms written towards “intelligent” machine musicianship are described. The final goal of this
+research is to have a robotic drummer accompany a professional human sitar player live in performance. 
+
+
+
+   
+      
+### Publications
+  1. Bretan M and Weinberg G > **"**A survey of Robotic Musicianship** "**  
+  2. Cicconet M,Bretan M and Weinberg G(2012) >**" Visual cues-based anticipation for percussionist-robot interaction**"  
+  3. Hoffman G, Weinberg G >**"Interactive improvisation with a robotic marimba player** ", Journal Autonomous robots,vol. 31,Springer press 2011  
+  4. Hoffman G,Weinberg G > **"Gesture-based Human-robot jazz improvisation**", Extended Abstract in the proceedings of ICML 11,Seattle,USA,2011 
+  5. Gopinath D and Weinberg G > **"A generative physical model approach for enhancing the stroke pallette for robotic drummers**", Arxiv,2016  
+  6. Bretan M,Gopinath D,Muliins P,Weinberg G > **"A robotic prosthesis for an amputee drummer**"  
+### Press 
+  1. Tech Crunch > **"Play that funky music**", March 5,2014  
+  2. NBC News > **"Robotic drumming prosthesis gives musician an extra hand**", March 5,2014  
+  3. The New York Times > **"An environmental film festivals and high-tech music**", Feb 24,2014  
+
+### Refrence:
+     https://www.instructables.com/id/Arduino-Drum-Man/ 
+     https://www.instructables.com/id/How-to-make-a-RockBand-Guitar-playing-Robot/ 
+     https://makezine.com/projects/make-robotic-drum-using-arduino-uno/ 
+     https://arduino.stackexchange.com/questions/12228/beginner-arduino-project-drumming-robot 
+     https://www.freetronics.com.au/blogs/news/6597687-make-your-own-arduino-controlled-robotic-drum-kit#.XFHIlB7hWDY 
+     https://forum.arduino.cc/index.php?topic=404505.0 
