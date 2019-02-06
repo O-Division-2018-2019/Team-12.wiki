@@ -36,8 +36,7 @@
 |13|No it is not required|
 
 
-### Objectives:- 
-Problem definition version 1: Design a robotic drum which is durable ,portable and compact made up of PVC and steel 
+
  
 
 
@@ -63,10 +62,12 @@ Rank the objectives in order of decreasing value of  importance in the list is
 Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows 
  
  _Problem Definition version 1.1_  
- Design a robot which can play musical instruments by its own to entertain audience  
+### Objectives:- 
+ Design a robotic drum which is durable ,portable and compact made up of PVC and steel 
 
 ### 1.3 Identify Constraints 
   Cost should not exceed 2500rs 
+  Robot construction should be done within 45 days
   Robot should not play more than 15 minutes
 
 _Problem definition version 1.2_ 
