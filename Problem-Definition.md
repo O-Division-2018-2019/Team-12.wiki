@@ -7,8 +7,9 @@
 |What other features do you want to add?|Client's objectives|
 |How many instruments simulateneously you want to play?||
 |In how many days should the robot get ready?|||
+|What should be the size of robot?|||
 |What should be the price?||
-|What should be the size of robot?||
+|What should be the durability?||
 |How many minutes do you want the robot to perform?|Constraints|
 |Do you want to record while playing?||
 |Do you want equilizer?|
