@@ -19,7 +19,7 @@
 |14|Do you want your robot to dance along with beats?|Establish Functions| 
 
 ### Obtain the information through basic survey and customer interaction and arrive at requirements.  
-|Sl. no|Answers|
+|Sl. no|Requirements|
 |------|-------|
 |1|It should play drum| 
 |2|It should have equiliser and it should rotate| 
