@@ -45,7 +45,7 @@ Based on the information gathered through interaction with client, initial surve
  
  _Problem Definition version 1.1_  
 ### Objectives:- 
- Design a robotic musician for upcoming event to entertain audience which is durable,portable,compact and made up of light weight materials.
+ Design a robot musician for an upcoming event to entertain audience which is durable,portable,compact and made up of light weight materials.
 
 ### Establish functions 
 1. The robot should record the music 
@@ -59,9 +59,9 @@ Based on the information gathered through interaction with client, initial surve
 
 _Problem definition version 1.2_ 
 
- Design a robotic drum for upcoming event to entertain audience which should be durable ,portable,compact,and made up of light weight materials. The project cost should not exceed 2500 RS,it should play atleast for 15 minutes and project should be completed within 45 days
+ Design a robot musician for an upcoming event to entertain audience which should be durable,portable,compact,and made up of light weight materials. The project cost should not exceed 2500 RS,it should play atleast for 15 minutes and project should be completed within 45 days
 
 
 
 _Problem definition version 1.3_  
- Design a robotic drum within 45 days,with light weight materials having human like appearance for upcoming event to entertain audience for 15 minutes with features like equilizer and rotatablility .The max cost should not exceed 2500 RS.
+ Design a robot musician within 45 days,with light weight materials having human like appearance for upcoming event to entertain audience for 15 minutes with features like equilizer and rotatablility .The maximum cost should not exceed 2500 RS.
