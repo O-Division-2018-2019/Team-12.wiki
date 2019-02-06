@@ -47,18 +47,18 @@ Prepare a list of design objectives priority among various is set through a tech
 
 |Objectives|Less weight|minimum cost|Less Time|Durable|Score| 
 |----------|-----------|------------|---------|-----------------|------|
-|**Less weight**|***|0|1|0|0|1|
-|**minimum cost**|1|***|1|1|0|3|
-|**Less Time**|1|0|***|1|0|2|
-|**Durable**|0|0|0|***|0|0|
+|**Less weight**|***|0|1|1|2|
+|**minimum cost**|1|***|1|1|3|
+|**Less Time**|0|0|***|1|1|
+|**Durable**|0|0|***|0|0|
 
 
 Rank the objectives in order of decreasing value of  importance in the list is 
-1. Cost
-2. Stand still
-3. Time
-4. variety 
-5. Storage/Recording 
+1. Min. Cost
+2. less Weight
+3. less Time
+4. Durable
+
 
 Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows 
  
