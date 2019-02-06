@@ -59,7 +59,7 @@ Based on the information gathered through interaction with client, initial surve
 
 _Problem definition version 1.2_ 
 
- Designed robotic drum for upcoming event to entertain audience should be durable ,portable,compact,made up of light weight materials. The project cost should not exceed 2500RS,it should play atleast for 15 minutes and project should be completed within 45 days
+ Designed robotic drum for upcoming event to entertain audience should be durable ,portable,compact,and made up of light weight materials. The project cost should not exceed 2500RS,it should play atleast for 15 minutes and project should be completed within 45 days
 
 
 
