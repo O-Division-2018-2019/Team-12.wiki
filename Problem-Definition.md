@@ -1,42 +1,22 @@
 ### Designers: Vidyashree ,Shridhatha
 ### Clients: Soumya,Vinay 
 
-|sl. no.|Questions such as|This question helps the designer to| 
-|-------|-----------------|-----------------------------------|
-|1|Which instrument you want to play?||
-|2|What other features do you want to add?|
-|3|what should be the durability of your product?|
-|4|What should be the size of robot?||
-|5|What material to be used to built the robot?|Client's objectives|
-|6|How many instruments simulateneously you want to play?||
-|7|In how many days should the robot get ready?|||
-|8|What should be the price?||
-|9|How many minutes do you want the robot to perform?|Constraints|
-|10|Do you want to record while playing?||
-|11|Do you want equilizer?|
-|12|Should your robot be mobile or standstill?|
-|13|Do you want your robot to look like human?||
-|14|Do you want your robot to dance along with beats?|Establish Functions| 
-
-### Obtain the information through basic survey and customer interaction and arrive at requirements.  
-|Sl. no|Requirements|
-|------|-------|
-|1|It should play drum| 
-|2|It should have equiliser and it should rotate| 
-|3|It should work for few years| 
-|4|It should be portable and compact| 
-|5|Robot material should be PVC and steel|
-|6|Robot should play two instruments|
-|7|within 45 days it should be completed|
-|8|Robot should perform 15 minutes|
-|9|Recording is not needed|
-|10|LED's are required along with equiliser|
-|11|It should rotate 360|
-|12|Yes it should have hands to beat drum|
-|13|No it is not required|
-
-
-
+|sl. no.|Questions such as|Requirements| OFC|
+|-------|-----------------|------------|----|
+|1|Which instrument you want to play?|It should play drum|O|
+|2|What other features do you want to add?|It should have equiliser and it should rotate|O|
+|3|what should be the durability of your product?|It should work for few years|O|
+|4|What should be the size of robot?|It should be portable and compact|O|
+|5|What material to be used to built the robot?|Materials with light weight should be used|O|
+|6|How many instruments simulateneously you want to play?|Robot should play two instruments|C|
+|7|In how many days should the robot get ready?|within 45 days it should be completed|C|
+|8|What should be the price?|price should not exceed 2500RS|C|
+|9|How many minutes do you want the robot to perform?|Robot should perform 15 minutes|C|
+|10|Do you want to record while playing?|Recording is not needed|F|
+|11|Do you want equilizer?|LED's are required along with equilizer|F|
+|12|Should your robot be mobile or standstill?|It should rotate 360|F|
+|13|Do you want your robot to look like human?|Yes it should have hands to beat drum|F|
+|14|Do you want your robot to dance along with beats?|Establish Functions| No it is not required|F|
  
 
 
