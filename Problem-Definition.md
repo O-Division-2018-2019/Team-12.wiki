@@ -1,29 +1,28 @@
 ### Designers: Vidyashree ,Shridhatha
 ### Clients: Soumya,Vinay 
 
-|sl. no.|Questions such as|This question helps the designer to|
-|1|-----------------|-----------------------------------|
-|2|Which instrument you want to play?||
-|3|What other features do you want to add?|
-|4|what should be the durability of your product?|
-|5|What should be the size of robot?||
-|6|What material to be used to built the robot?|Client's objectives|
-|7|How many instruments simulateneously you want to play?||
-|8|In how many days should the robot get ready?|||
-|9|What should be the price?||
-|10|How many minutes do you want the robot to perform?|Constraints|
-|11|Do you want to record while playing?||
-|12|Do you want equilizer?|
-|13|Should your robot be mobile or standstill?|
-|14|Do you want your robot to look like human?||
-|15|Do you want your robot to dance along with beats?|Establish Functions| 
+|sl. no.|Questions such as|This question helps the designer to| 
+|-------|-----------------|-----------------------------------|
+|1|Which instrument you want to play?||
+|2|What other features do you want to add?|
+|3|what should be the durability of your product?|
+|4|What should be the size of robot?||
+|5|What material to be used to built the robot?|Client's objectives|
+|6|How many instruments simulateneously you want to play?||
+|7|In how many days should the robot get ready?|||
+|8|What should be the price?||
+|9|How many minutes do you want the robot to perform?|Constraints|
+|10|Do you want to record while playing?||
+|11|Do you want equilizer?|
+|12|Should your robot be mobile or standstill?|
+|13|Do you want your robot to look like human?||
+|14|Do you want your robot to dance along with beats?|Establish Functions| 
 
 ### Obtain the information through basic survey and customer interaction and arrive at requirements.  
-|----------------------|--------------|
-||1|It should play drum|
-|2|It should have equiliser and it should rotate|
-|3|It should work for few years|
-|4|It should be portable and compact|
+|1|It should play drum| 
+|2|It should have equiliser and it should rotate| 
+|3|It should work for few years| 
+|4|It should be portable and compact| 
 |5|
 
 
