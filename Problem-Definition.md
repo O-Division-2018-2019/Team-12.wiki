@@ -1,12 +1,9 @@
-### Designers:
-### Clients: 
-### Users:
+### Designers: Vidyashree ,Shridhatha
+### Clients: Soumya,Vinay 
 
 |Questions such as|This question helps the designer to|
 |-----------------|-----------------------------------|
 |Which instrument you want to play?||
-|Do you want your robot to perform various tasks?||
-|Do you want robot to operate different instruments?||
 |Should your robot be mobile or standstill?|Client's objectives|
 |How many instruments simulateneously you want to play?||
 |In how many days should the robot get ready?|||
@@ -41,13 +38,13 @@
 ### 1.2 Prioritize the identified design objectives 
 Prepare a list of design objectives priority among various is set through a technique called Pairwise Comparision Chart (PCC)
 
-|Objectives|Variety|Stand still|Time|storage/recording|cost|Score| 
-|----------|-------|-----------|----|-----------------|----|-----|
-|Variety|***|0|1|0|0|1|
-|Stand still|1|***|1|1|0|3|
-|Time|1|0|***|1|0|2|
+|Objectives|Less weight|minimum cost|Less Time|storage/recording||Score| 
+|----------|-----------|------------|---------|-----------------|------|
+|Less weight|***|0|1|0|0|1|
+|minimum cost|1|***|1|1|0|3|
+|Less Time|1|0|***|1|0|2|
 |storage/recording|0|0|0|***|0|0|
-|cost|1|1|1|1|***|4|
+||1|1|1|1|***|4|
 
 Rank the objectives in order of decreasing value of  importance in the list is 
 1. Cost
