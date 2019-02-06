@@ -63,21 +63,22 @@ Based on the information gathered through interaction with client, initial surve
  
  _Problem Definition version 1.1_  
 ### Objectives:- 
- Design a robotic drum which is durable ,portable and compact made up of PVC and steel 
-
-### 1.3 Identify Constraints 
-  Cost should not exceed 2500rs 
-  Robot construction should be done within 45 days
-  Robot should not play more than 15 minutes
-
-_Problem definition version 1.2_ 
-
-Design a robot which can play instrument for 15 minutes and the cost should not exceed 2500rs.
+ Design a robotic drum for upcoming event to entertain audience which is durable ,portable and compact made up of PVC and steel 
 
 ### Establish functions 
 1. The robot should record the beats 
 2. The robot should store the recordings.
 3. The robot should contain equiliser. 
 
+
+_Problem definition version 1.2_ 
+
+ Design a robotic drum for upcoming event to entertain audience which is durable ,portable and compact made up of PVC and steel with features like equliser and rotatable and should be like human in appearnace.
+
+### 1.3 Identify Constraints 
+  Cost should not exceed 2500rs 
+  Robot construction should be done within 45 days
+  Robot should not play more than 15 minutes
+
 _Problem definition version 1.3_  
- Design a robot which can play instruments for 15 minutes and which can record and store the beats and it contains equiliser and max cost should be 2500rs.
+ Design a robotic drum within 45 days with human like apperance for upcoming event to entertain audience for 15 minutes with features like equliser and rotatablility .The max cost should not exceed 2500RS
