@@ -1,27 +1,32 @@
 ### Designers: Vidyashree ,Shridhatha
 ### Clients: Soumya,Vinay 
 
-|Questions such as|This question helps the designer to|
-|-----------------|-----------------------------------|
-|Which instrument you want to play?||
-|What other features do you want to add?|
-|what should be the durability of your product?|
-|What should be the size of robot?||
-|What material to be used to built the robot?|Client's objectives|
-|How many instruments simulateneously you want to play?||
-|In how many days should the robot get ready?|||
-|What should be the price?||
-|How many minutes do you want the robot to perform?|Constraints|
-|Do you want to record while playing?||
-|Do you want equilizer?|
-|Should your robot be mobile or standstill?|
-|Do you want your robot to look like human?||
-|Do you want your robot to dance along with beats?|Establish Functions| 
+|sl. no.|Questions such as|This question helps the designer to|
+|1|-----------------|-----------------------------------|
+|2|Which instrument you want to play?||
+|3|What other features do you want to add?|
+|4|what should be the durability of your product?|
+|5|What should be the size of robot?||
+|6|What material to be used to built the robot?|Client's objectives|
+|7|How many instruments simulateneously you want to play?||
+|8|In how many days should the robot get ready?|||
+|9|What should be the price?||
+|10|How many minutes do you want the robot to perform?|Constraints|
+|11|Do you want to record while playing?||
+|12|Do you want equilizer?|
+|13|Should your robot be mobile or standstill?|
+|14|Do you want your robot to look like human?||
+|15|Do you want your robot to dance along with beats?|Establish Functions| 
 
 ### Obtain the information through basic survey and customer interaction and arrive at requirements.  
+|----------------------|--------------|
+||1|It should play drum|
+|2|It should have equiliser and it should rotate|
+|3|It should work for few years|
+|4|It should be portable and compact|
+|5|
 
-|Objective and from Lit. Survey|Requirements|
-|------------------------------|------------|
+
 |Based on client's need robot should perform different instruments|Robot should play instruments like Guitar,Drum|
 |Based on client's need robot should be standstill|Robot should be placed in stand|
 |According to client the robot should be operated for 15 miutes|Robot should function for 15 minutes not less than that|
