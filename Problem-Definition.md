@@ -37,20 +37,21 @@
 
 
 ### Objectives:- 
-|Problem definition version 1:
+Problem definition version 1: Design a robotic drum which is durable ,portable and compact made up of PVC and steel 
+ 
 
 
 
 ### 1.2 Prioritize the identified design objectives 
 Prepare a list of design objectives priority among various is set through a technique called Pairwise Comparision Chart (PCC)
 
-|Objectives|Less weight|minimum cost|Less Time||Score| 
+|Objectives|Less weight|minimum cost|Less Time|Durable|Score| 
 |----------|-----------|------------|---------|-----------------|------|
-|Less weight|***|0|1|0|0|1|
-|minimum cost|1|***|1|1|0|3|
-|Less Time|1|0|***|1|0|2|
-|storage/recording|0|0|0|***|0|0|
-||1|1|1|1|***|4|
+|**Less weight**|***|0|1|0|0|1|
+|**minimum cost**|1|***|1|1|0|3|
+|**Less Time**|1|0|***|1|0|2|
+|**Durable**|0|0|0|***|0|0|
+
 
 Rank the objectives in order of decreasing value of  importance in the list is 
 1. Cost
