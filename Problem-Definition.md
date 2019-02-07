@@ -53,12 +53,14 @@ Based on the information gathered through interaction with client, initial surve
 3. The robot should contain equilizer. 
 4. Display "welcome,let's begin" message.
 5. Keep ready next music in queue.
-6. 
+6. Along with music lyrics should be displayed. 
+
 
 ### 1.2 Identify Constraints 
   Cost should not exceed 2500 Rs 
   Robot construction should be done within 45 days
   Robot should play atleast 3 hours 
+  Robot should play melodies one at a time.
 
 _Problem definition version 1.2_ 
 
