@@ -64,4 +64,4 @@ _Problem definition version 1.2_
 
 
 _Problem definition version 1.3_  
- Design a robot musician within 45 days,which is compact,portable,madeup of light weight materials.It should be like human in appearance.This is used for upcoming event to entertain audience for 15 minutes. The features include equilizer and rotatablility .The maximum cost should not exceed 2500 RS.
+ Design a robot musician within 45 days which should be compact,portable and made up of light weight material also should be like human in appearance for an upcoming event to entertain audience for 15 minutes. The feature includes equilizer and rotatablility .The maximum cost should not exceed 2500 RS.
