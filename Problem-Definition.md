@@ -8,8 +8,8 @@
 |3|What should be the size of robot?|It should be portable and compact|O|
 |4|What should be the size of piano?|It should be compatible with size of robot|O|
 |4|What material to be used to built the robot?|Materials with light weight should be used|O|
-|5|Which instrument you want to play?|It should play atleast one instrument|C|
-|6|How many instruments simulateneously you want to play?|Robot should play two instruments|C|
+|5|Which instrument you want to play?|It should play piano|C|
+|6|How many instruments simulateneously you want to play?|One instrument is enough|O|
 |7|In how many days should the robot get ready?|within 45 days it should be completed|C|
 |8|What should be the price?|price should not exceed 2500RS|C|
 |9|How many minutes do you want the robot to perform?|Robot should perform 15 minutes|C|
