@@ -6,17 +6,22 @@
 |1|What other features do you want to add?|It should be user friendly|O|
 |2|what should be the durability of your product?|Long time usage is required|O|
 |3|What should be the size of robot?|It should be portable and compact|O|
+|4|What should be the size of piano?|It should be compatible with size of robot|O|
 |4|What material to be used to built the robot?|Materials with light weight should be used|O|
 |5|Which instrument you want to play?|It should play atleast one instrument|C|
 |6|How many instruments simulateneously you want to play?|Robot should play two instruments|C|
 |7|In how many days should the robot get ready?|within 45 days it should be completed|C|
 |8|What should be the price?|price should not exceed 2500RS|C|
 |9|How many minutes do you want the robot to perform?|Robot should perform 15 minutes|C|
-|10|Do you want to record while playing?|yes,we want the robot to record the music|F|
-|11|Do you want equilizer?|LED's are required along with equilizer|F|
-|12|Should your robot be mobile or standstill?|It should rotate 360|F|
-|13|Do you want your robot to look like human?|Yes it should have hands to beat drum|F|
-|14|Do you want your robot to dance along with beats?|No it is not required|F| 
+|10|What should be the number of keys in piaono?|37 keys are required|C| 
+|11|What are the dimensions of piano?|43.44 * 17.4 * 5.6(in cms)|C|
+|10|Do you want to record while playing?|yes,we want the robot to record the music|F| 
+|11|Do you want anything to display?|Display welcome message and lyrics is required|F|
+|12|Do you want equilizer?|LED's are required along with equilizer|F|
+|13|Do you want list of songs to be in queue?|music should be played one after another|F|
+|14|Should your robot be mobile or standstill?|It should rotate 360|F|
+|15|Do you want your robot to look like human?|Yes it should have hands to beat drum|F|
+|16|Do you want your robot to dance along with beats?|No it is not required|F| 
 
 **(O-Objectives,F-functions,C-constraints)**
  
