@@ -13,15 +13,15 @@
 |7|In how many days should the robot get ready?|within 45 days it should be completed|C|
 |8|What should be the price?|price should not exceed 2500RS|C|
 |9|How many minutes do you want the robot to perform?|Robot should perform 15 minutes|C|
-|10|What should be the number of keys in piaono?|37 keys are required|C| 
+|10|What should be the number of keys in piano?|37 keys are required|C| 
 |11|What are the dimensions of piano?|43.44 * 17.4 * 5.6(in cms)|C|
-|10|Do you want to record while playing?|yes,we want the robot to record the music|F| 
-|11|Do you want anything to display?|Display welcome message and lyrics is required|F|
-|12|Do you want equilizer?|LED's are required along with equilizer|F|
-|13|Do you want list of songs to be in queue?|music should be played one after another|F|
-|14|Should your robot be mobile or standstill?|It should rotate 360|F|
-|15|Do you want your robot to look like human?|Yes it should have hands to beat drum|F|
-|16|Do you want your robot to dance along with beats?|No it is not required|F| 
+|12|Do you want to record while playing?|robot should record the music|F| 
+|13|Do you want anything to display?|Display welcome message and lyrics is required|F|
+|14|Do you want equilizer?|LED's are required along with equilizer|F|
+|15|Do you want list of songs to be in queue?|music should be played one after another|F|
+|16|Should your robot be mobile or standstill?|It should rotate 360|F|
+|17|Do you want your robot to look like human?|Yes it should have hands to beat drum|F|
+|18|Do you want your robot to dance along with beats?|No it is not required|F| 
 
 **(O-Objectives,F-functions,C-constraints)**
  
