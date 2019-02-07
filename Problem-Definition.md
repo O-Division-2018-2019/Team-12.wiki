@@ -37,7 +37,7 @@ Prepare a list of design objectives priority among various is set through a tech
 Rank the objectives in order of decreasing value of  importance in the list is 
 1. Affordable
 2. Ease of use
-3. Portable
+3. Audible
 4. Durable
 
 
@@ -45,7 +45,7 @@ Based on the information gathered through interaction with client, initial surve
  
  _Problem Definition version 1.1_  
 ### Objectives:- 
- Design a robot musician for an upcoming event to entertain audience which is durable,portable,compact and made up of light weight materials.
+ Design a robot musician for an upcoming event to entertain audience which is durable,Audible,compact and made up of light weight materials.
 
 ### Establish functions 
 1. The robot should record the music 
@@ -59,9 +59,9 @@ Based on the information gathered through interaction with client, initial surve
 
 _Problem definition version 1.2_ 
 
- For an upcoming event there is a need of robot musician to entertain audience which should be durable,portable,compact,and made up of light weight materials. The project cost should not exceed 2500 RS,it should play atleast for 15 minutes. It should be completed within 45 days.
+ For an upcoming event there is a need of robot musician to entertain audience which should be durable,Audible,compact,and made up of light weight materials. The project cost should not exceed 2500 RS,it should play atleast for 15 minutes. It should be completed within 45 days.
 
 
 
 _Problem definition version 1.3_  
- Design a robot musician within 45 days which should be compact,portable and made up of light weight material also should be like human in appearance for an upcoming event to entertain audience for 15 minutes. The feature includes equilizer and rotatablility .The maximum cost should not exceed 2500 RS.
+ Design a robot musician within 45 days which should be compact,audible and made up of light weight material also should be like human in appearance for an upcoming event to entertain audience for 15 minutes. The feature includes equilizer and rotatablility .The maximum cost should not exceed 2500 RS.
