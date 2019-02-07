@@ -59,7 +59,7 @@ Based on the information gathered through interaction with client, initial surve
 
 _Problem definition version 1.2_ 
 
- Design a robot musician for an upcoming event to entertain audience which should be durable,portable,compact,and made up of light weight materials. The project cost should not exceed 2500 RS,it should play atleast for 15 minutes and project should be completed within 45 days
+ For an upcoming event there is a need of robot musician to entertain audience which should be durable,portable,compact,and made up of light weight materials. The project cost should not exceed 2500 RS,it should play atleast for 15 minutes. It should be completed within 45 days.
 
 
 
