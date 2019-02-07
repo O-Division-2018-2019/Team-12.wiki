@@ -26,11 +26,11 @@
 ### 1.2 Prioritize the identified design objectives 
 Prepare a list of design objectives priority among various is set through a technique called Pairwise Comparision Chart (PCC)
 
-|_Objectives_|Ease of use|affordable|portable|Durable|Score| 
-|----------|-----------|------------|---------|-----------------|------|
+|_Objectives_|Ease of use|affordable|Audible|Durable|Score| 
+|----------|-----------|------------|-------|-------|------|
 |**Ease of use**|***|0|1|1|2|
 |**affordable**|1|***|1|1|3|
-|**portable**|0|0|***|1|1|
+|**Audible**|0|0|***|1|1|
 |**Durable**|0|0|0|***|0|
 
 
