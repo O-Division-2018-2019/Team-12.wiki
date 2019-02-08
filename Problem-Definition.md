@@ -14,7 +14,7 @@
 |9|Which instrument you want to play?|It should play piano|C|
 |10|In how many days should the robot get ready?|within 45 days it should be completed|C|
 |11|What should be the price?|price should not exceed 2500RS|C|
-|12|How many minutes do you want the robot to perform?|Robot should perform 15 minutes|C|
+|12|How many minutes do you want the robot to perform?|Robot should perform atleast 3 hours|C|
 |13|What should be the number of keys in piano?|37 keys are required|C| 
 |14|What are the dimensions of piano?|43.44 * 17.4 * 5.6(in cms)|C|
 |15|Do you want to record while playing?|robot should record the music|F| 
@@ -61,7 +61,8 @@ Based on the information gathered through interaction with client, initial surve
 3. The robot should contain equilizer. 
 4. Display "welcome,let's begin" message.
 5. Keep ready next music in queue.
-6. Along with music lyrics should be displayed. 
+6. Along with music lyrics should be displayed.
+7. Robot should rotate. 
 
 
 ### 1.2 Identify Constraints 
@@ -72,9 +73,9 @@ Based on the information gathered through interaction with client, initial surve
 
 _Problem definition version 1.2_ 
 
- For an upcoming event there is a need of robot musician to entertain audience which should be durable,Audible,compact,and made up of light weight materials. The project cost should not exceed 2500 RS,it should play atleast for 3 hours. It should be completed within 45 days.
+ For an upcoming event there is a need of robot musician which plays piano with 37 keys, to entertain audience which should be durable,Audible,compatible,and made up of light weight materials. The dimension should be 43.44 * 17.4 * 5.6(in cms).The project cost should not exceed 2500 RS,it should play atleast for 3 hours. It should be completed within 45 days.
 
 
 
 _Problem definition version 1.3_  
- Design a robot musician within 45 days which should be compact,audible and made up of light weight material also should be like human in appearance for an upcoming event to entertain audience for 15 minutes. The feature includes equilizer and rotatablility .The maximum cost should not exceed 2500 RS.
+ Design a wifi controlled robot piano with 37 keys 0f dimension 43.44 * 17.4 * 5.6(in cms). The robot should be compatible,audible and made up of light weight material also should be like human in appearance. It is used for an upcoming event to entertain audience for 3 hours. The additional features includes equilizer,Displaying of lyrics,play next music and it should rotate also.The maximum cost should not exceed 2500 RS.
