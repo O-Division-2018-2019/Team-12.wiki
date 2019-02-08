@@ -52,7 +52,8 @@ Based on the information gathered through interaction with client, initial surve
  
  _Problem Definition version 1.1_  
 ### Objectives:- 
- Design a robot musician for an upcoming event to entertain audience which is durable,Audible, compatible and made up of light weight materials.
+
+ Design a userfriendly robot musician for an upcoming event to entertain audience.The robot should be made up of light weight materials so that it is easy to handle and it must be compatible with the size of piano.
 
 ### Establish functions 
 1. The robot should record and store the music 
