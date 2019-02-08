@@ -33,12 +33,13 @@
 ### 1.2 Prioritize the identified design objectives 
 Prepare a list of design objectives priority among various is set through a technique called Pairwise Comparision Chart (PCC)
 
-|_Objectives_|Ease of use|affordable|Audible|Durable|Score| 
-|----------|-----------|------------|-------|-------|------|
-|**Ease of use**|***|0|1|1|2|
-|**affordable**|1|***|1|1|3|
-|**Audible**|0|0|***|1|1|
-|**Durable**|0|0|0|***|0|
+|_Objectives_|Ease of use|affordable|Audible|Durable|Compatible|Score| 
+|----------|-----------|------------|-------|-------|----------|-----| 
+|**Ease of use**|***|0|1|1|1|3|
+|**affordable**|1|***|1|1|1|4|
+|**Audible**|0|0|***|1|1|2|
+|**Durable**|0|0|0|***|1|1|
+|**Compatible**|0|0|0|0|***|0|
 
 
 Rank the objectives in order of decreasing value of  importance in the list is 
@@ -46,13 +47,14 @@ Rank the objectives in order of decreasing value of  importance in the list is
 2. Ease of use
 3. Audible
 4. Durable
+5. Compatible
 
 
 Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows 
  
  _Problem Definition version 1.1_  
 ### Objectives:- 
- Design a robot musician for an upcoming event to entertain audience which is durable,Audible,compact and made up of light weight materials.
+ Design a robot musician for an upcoming event to entertain audience which is durable,Audible, compatible and made up of light weight materials.
 
 ### Establish functions 
 1. The robot should record and store the music 
