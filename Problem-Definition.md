@@ -19,7 +19,7 @@
 |14|What should be the number of keys in piano?|37 keys are required|C| 
 |15|What are the dimensions of piano?|43.44 * 17.4 * 5.6(in cms)|C|
 |16|Do you want to record while playing?|robot should record the music|F| 
-|17|Do you want anything to display?|Display welcome message and lyrics is required|F|
+|17|Do you want anything to display?|Display welcome message and song name|F|
 |18|Do you want equilizer?|LED's are required along with equilizer|F|
 |19|Do you want list of songs to be in queue?|music should be played one after another|F|
 |20|Should your robot be mobile or standstill?|It should rotate 360°|F| 
@@ -32,21 +32,23 @@
 ### 1.2 Prioritize the identified design objectives 
 Prepare a list of design objectives priority among various is set through a technique called Pairwise Comparision Chart (PCC)
 
-|_Objectives_|Ease of use|affordable|Audible|Durable|Compatible|Score| 
-|----------|-----------|------------|-------|-------|----------|-----| 
-|**Ease of use**|***|0|1|1|1|3|
-|**affordable**|1|***|1|1|1|4|
-|**Audible**|0|0|***|1|1|2|
-|**Durable**|0|0|0|***|1|1|
-|**Compatible**|0|0|0|0|***|0|
+|_Objectives_|Ease of use|affordable|Audible|Durable|Compatible|quality of music|Score| 
+|----------|-----------|------------|-------|-------|----------|----------------|-----| 
+|**Ease of use**|***|0|1|1|1|0|3|
+|**affordable**|1|***|1|1|1|0|4|
+|**Audible**|0|0|***|1|1|0|2|
+|**Durable**|0|0|0|***|1|0|1|
+|**Compatible**|0|0|0|0|***|0|0|
+|**quality of music**|1|1|1|1|1|***|5|
 
 
 Rank the objectives in order of decreasing value of  importance in the list is 
-1. Affordable
-2. Ease of use
-3. Audible
-4. Durable
-5. Compatible
+1.quality of music
+2. Affordable
+3. Ease of use
+4. Audible
+5. Durable
+6. Compatible
 
 
 Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows 
@@ -56,6 +58,11 @@ Based on the information gathered through interaction with client, initial surve
 
  Design a userfriendly robot musician for an upcoming event to entertain audience.The robot should be made up of light weight materials so that it is easy to handle and it must be compatible with the size of piano.
 
+### 1.2 Identify Constraints 
+  1. Cost should not exceed 2500 Rs.
+  2. Robot construction should be done within 90 days.
+  3. Robot should play atleast 3 hours. 
+
 ### Establish functions 
 1. The robot should record and store the music.
 2. Wi-Fi controlled bot.
@@ -64,12 +71,6 @@ Based on the information gathered through interaction with client, initial surve
 5. Keep ready next music in queue.
 6. Along with tone music name should be displayed.
 7. Robot should rotate. 
-
-
-### 1.2 Identify Constraints 
-  1. Cost should not exceed 2500 Rs.
-  2. Robot construction should be done within 90 days.
-  3. Robot should play atleast 3 hours.
 
 _Problem definition version 1.2_ 
 
