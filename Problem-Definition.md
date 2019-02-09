@@ -6,6 +6,7 @@
 |1|What other features do you want to add?|It should be user friendly|O|
 |2|what task do you want your robot to perform?|It should play pleasant music|O|
 |3|Why are you looking for robot to perform?|Breakless performance is required|O|
+|4|what is the purpose of design?|to entertain audienes|o|
 |4|how should be the intensity of music?| intensity of the sound should be varied according to music|O|
 |5|what should be the durability of your product?|Long time usage is required|O|
 |6|What should be the size of robot?|It should be portable and compact|O|
@@ -32,11 +33,11 @@
 ### 1.2 Prioritize the identified design objectives 
 Prepare a list of design objectives priority among various is set through a technique called Pairwise Comparision Chart (PCC)
 
-|_Objectives_|Ease of use|affordable|Audible|Durable|Compatible|quality of music|Score| 
+|_Objectives_|Ease of use|affordable|purpose|Durable|Compatible|quality of music|Score| 
 |----------|-----------|------------|-------|-------|----------|----------------|-----| 
 |**Ease of use**|***|0|1|1|1|0|3|
 |**affordable**|1|***|1|1|1|0|4|
-|**Audible**|0|0|***|1|1|0|2|
+|**purpose**|0|0|***|1|1|0|2|
 |**Durable**|0|0|0|***|1|0|1|
 |**Compatible**|0|0|0|0|***|0|0|
 |**quality of music**|1|1|1|1|1|***|5|
@@ -59,6 +60,7 @@ Based on the information gathered through interaction with client, initial surve
  Design a userfriendly robot musician for an upcoming event to entertain audience.The robot should be made up of light weight materials so that it is easy to handle and it must be compatible with the size of piano.
 
 ### 1.2 Identify Constraints 
+
   1. Cost should not exceed 2500 Rs.
   2. Robot construction should be done within 90 days.
   3. Robot should play atleast 3 hours. 
