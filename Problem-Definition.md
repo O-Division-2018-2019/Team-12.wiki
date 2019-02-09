@@ -57,7 +57,7 @@ Based on the information gathered through interaction with client, initial surve
  _Problem Definition version 1.1_  
 ### Objectives:- 
 
- Design a userfriendly robot musician for an upcoming event to entertain audience.The robot should be made up of light weight materials so that it is easy to handle and it must be compatible with the size of piano.
+ Design a userfriendly robot piano which plays pleasant music for an upcoming event to entertain audience.The robot should be made up of light weight materials so that it is easy to handle and it must be compatible with the size of piano.
 
 ### 1.2 Identify Constraints 
 
@@ -76,9 +76,9 @@ Based on the information gathered through interaction with client, initial surve
 
 _Problem definition version 1.2_ 
 
- For an upcoming event there is a need of robot musician which plays piano with 37 keys, to entertain audience which should be durable,Audible,compatible,and made up of light weight materials. The dimension should be 43.44 * 17.4 * 5.6(in cms).The project cost should not exceed 2500 RS,it should play atleast for 3 hours. It should be completed within 45 days.
+ For an upcoming event there is a need of robot musician which plays pleasant music using piano (37 keys) to entertain audience which should be durable,Audible,compatible,and made up of light weight materials. The dimension should be 43.44 * 17.4 * 5.6(in cms).The project cost should not exceed 2500 RS,it should play atleast for 3 hours. It should be completed within 45 days.
 
 
 
 _Problem definition version 1.3_  
- Design a wireless controlled robot piano with 37 keys and dimension of piano should be 43.44 * 17.4 * 5.6(in cms) so that it is compatible with robot. The robot should be audible and made up of light weight material. It is used for an upcoming event to entertain audience for 3 hours. The additional features includes equilizer,Displaying of lyrics,keep ready next music in queue and it should rotate.The maximum cost should not exceed 2500 RS.
+ Design a wireless controlled robot piano with 37 keys and dimension of piano should be 43.44 * 17.4 * 5.6(in cms) so that it is compatible with robot. The robot should be audible and made up of light weight material. It is used for an upcoming event to entertain audience for 3 hours with its pleasant music. The additional features includes equilizer,Displaying of lyrics,keep ready next music in queue and it should rotate.The maximum cost should not exceed 2500 RS.
