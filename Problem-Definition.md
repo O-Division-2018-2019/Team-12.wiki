@@ -4,7 +4,8 @@
 |sl. no.|Questions such as|Requirements| OFC|
 |-------|-----------------|------------|----|
 |1|What other features do you want to add?|It should be user friendly|O|
-|2|Why are you looking for robot to perform?|breakless performance is required|O|
+|2|what task do you want your robot to perform?|It should play pleasant music|O|
+|2|Why are you looking for robot to perform?|Breakless performance is required|O|
 |3|how should be the intensity of music?| intensity of the sound should be varied according to music|O|
 |4|what should be the durability of your product?|Long time usage is required|O|
 |5|What should be the size of robot?|It should be portable and compact|O|
@@ -56,20 +57,19 @@ Based on the information gathered through interaction with client, initial surve
  Design a userfriendly robot musician for an upcoming event to entertain audience.The robot should be made up of light weight materials so that it is easy to handle and it must be compatible with the size of piano.
 
 ### Establish functions 
-1. The robot should record and store the music 
-2. Wi-Fi controlled bot
+1. The robot should record and store the music.
+2. Wi-Fi controlled bot.
 3. The robot should contain equilizer. 
 4. Display "welcome,let's begin" message.
 5. Keep ready next music in queue.
-6. Along with music lyrics should be displayed.
+6. Along with tone music name should be displayed.
 7. Robot should rotate. 
 
 
 ### 1.2 Identify Constraints 
-  Cost should not exceed 2500 Rs 
-  Robot construction should be done within 45 days
-  Robot should play atleast 3 hours 
-  Robot should play melodies one at a time.
+  1. Cost should not exceed 2500 Rs.
+  2. Robot construction should be done within 90 days.
+  3. Robot should play atleast 3 hours.
 
 _Problem definition version 1.2_ 
 
