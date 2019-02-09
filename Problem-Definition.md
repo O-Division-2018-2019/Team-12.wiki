@@ -23,6 +23,7 @@
 |18|Do you want equilizer?|LED's are required along with equilizer|F|
 |19|Do you want list of songs to be in queue?|music should be played one after another|F|
 |20|Should your robot be mobile or standstill?|It should rotate 360°|F| 
+
 **(O-Objectives,F-functions,C-constraints)**
  
 
