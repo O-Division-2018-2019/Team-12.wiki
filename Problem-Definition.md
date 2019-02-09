@@ -3,8 +3,8 @@
 
 |sl. no.|Questions such as|Requirements| OFC|
 |-------|-----------------|------------|----|
-|1|What other features do you want to add?|It should be user friendly|O|
-|2|what task do you want your robot to perform?|It should play pleasant music|O|
+|1|what task do you want your robot to perform?|It should play pleasant music|O|
+|2|What other features do you want to add?|It should be user friendly|O|
 |3|Why are you looking for robot to perform?|Breakless performance is required|O|
 |4|what is the purpose of design?|to entertain audienes|o|
 |4|how should be the intensity of music?| intensity of the sound should be varied according to music|O|
