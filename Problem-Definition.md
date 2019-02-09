@@ -6,7 +6,7 @@
 |1|what task do you want your robot to perform?|It should play pleasant music|O|
 |2|What other features do you want to add?|It should be user friendly|O|
 |3|Why are you looking for robot to perform?|Breakless performance is required|O|
-|4|what is the purpose of design?|to entertain audienes|o|
+|4|what is the purpose of design?|to entertain audienes|O|
 |4|how should be the intensity of music?| intensity of the sound should be varied according to music|O|
 |5|what should be the durability of your product?|Long time usage is required|O|
 |6|What should be the size of robot?|It should be portable and compact|O|
@@ -35,9 +35,9 @@ Prepare a list of design objectives priority among various is set through a tech
 
 |_Objectives_|Ease of use|affordable|purpose|Durable|Compatible|quality of music|Score| 
 |----------|-----------|------------|-------|-------|----------|----------------|-----| 
-|**Ease of use**|***|0|1|1|1|0|3|
-|**affordable**|1|***|1|1|1|0|4|
-|**purpose**|0|0|***|1|1|0|2|
+|**Ease of use**|***|0|0|1|1|0|2|
+|**affordable**|1|***|0|1|1|0|3|
+|**purpose**|1|1|***|1|1|0|4|
 |**Durable**|0|0|0|***|1|0|1|
 |**Compatible**|0|0|0|0|***|0|0|
 |**quality of music**|1|1|1|1|1|***|5|
@@ -67,7 +67,7 @@ Based on the information gathered through interaction with client, initial surve
 
 ### Establish functions 
 1. The robot should record and store the music.
-2. Wi-Fi controlled bot.
+2. wireless controlled bot.
 3. The robot should contain equilizer. 
 4. Display "welcome,let's begin" message.
 5. Keep ready next music in queue.
@@ -81,4 +81,4 @@ _Problem definition version 1.2_
 
 
 _Problem definition version 1.3_  
- Design a wifi controlled robot piano with 37 keys and dimension of piano should be 43.44 * 17.4 * 5.6(in cms) so that it is compatible with robot. The robot should be audible and made up of light weight material. It is used for an upcoming event to entertain audience for 3 hours. The additional features includes equilizer,Displaying of lyrics,keep ready next music in queue and it should rotate.The maximum cost should not exceed 2500 RS.
+ Design a wireless controlled robot piano with 37 keys and dimension of piano should be 43.44 * 17.4 * 5.6(in cms) so that it is compatible with robot. The robot should be audible and made up of light weight material. It is used for an upcoming event to entertain audience for 3 hours. The additional features includes equilizer,Displaying of lyrics,keep ready next music in queue and it should rotate.The maximum cost should not exceed 2500 RS.
