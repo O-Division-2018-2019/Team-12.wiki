@@ -7,23 +7,23 @@
 |2|What other features do you want to add?|It should be user friendly|O|
 |3|Why are you looking for robot to perform?|Breakless performance is required|O|
 |4|What is the purpose of design?|Entertainment for audience|O|
-|4|How should be the intensity of music?| Intensity of the sound should be varied according to music|O|
-|5|What should be the durability of your product?|Long time usage is required|O|
-|6|What should be the size of robot?|It should be portable and compact|O|
-|7|What should be the size of piano?|It should be compatible with size of robot|O|
-|8|What material to be used to built the robot?|Materials with light weight should be used|O|
-|9|How many instruments simulateneously you want to play?|One instrument is enough|O|
-|10|Which instrument you want to play?|It should play piano|C|
-|11|In how many days should the robot get ready?|within 45 days it should be completed|C|
-|12|What should be the price?|price should not exceed 2500RS|C|
-|13|How many minutes do you want the robot to perform?|Robot should perform atleast 3 hours|C|
-|14|What should be the number of keys in piano?|37 keys are required|C| 
-|15|What are the dimensions of piano?|43.44 * 17.4 * 5.6(in cms)|C|
-|16|Do you want to record while playing?|robot should record the music|F| 
-|17|Do you want anything to display?|Display welcome message and song name|F|
-|18|Do you want equilizer?|LED's are required along with equilizer|F|
-|19|Do you want list of songs to be in queue?|music should be played one after another|F|
-|20|Should your robot be mobile or standstill?|It should rotate 360°|F| 
+|5|How should be the intensity of music?| Intensity of the sound should be varied according to music|O|
+|6|What should be the durability of your product?|Long time usage is required|O|
+|7|What should be the size of robot?|It should be portable and compact|O|
+|8|What should be the size of piano?|It should be compatible with size of robot|O|
+|9|What material to be used to built the robot?|Materials with light weight should be used|O|
+|10|How many instruments simulateneously you want to play?|One instrument is enough|O|
+|11|Which instrument you want to play?|It should play piano|C|
+|12|In how many days should the robot get ready?|within 45 days it should be completed|C|
+|13|What should be the price?|price should not exceed 2500RS|C|
+|14|How many minutes do you want the robot to perform?|Robot should perform atleast 3 hours|C|
+|15|What should be the number of keys in piano?|37 keys are required|C| 
+|16|What are the dimensions of piano?|43.44 * 17.4 * 5.6(in cms)|C|
+|17|Do you want to record while playing?|robot should record the music|F| 
+|18|Do you want anything to display?|Display welcome message and song name|F|
+|19|Do you want equilizer?|LED's are required along with equilizer|F|
+|20|Do you want list of songs to be in queue?|music should be played one after another|F|
+|21|Should your robot be mobile or standstill?|It should rotate 360°|F| 
 
 **(O-Objectives,F-functions,C-constraints)**
  
