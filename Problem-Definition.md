@@ -40,7 +40,7 @@ Prepare a list of design objectives priority among various is set through a tech
 |**Ease of use**|0|0|***|1|1|0|2|
 |**Affordable**|1|0|1|***|1|0|3|
 |**Durable**|0|0|0|1|***|0|1|
-|**Compatible**|0|0|0|0|0|0|***|
+|**Compatible**|0|0|0|0|0|***|0|
 
 
 
