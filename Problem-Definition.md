@@ -14,7 +14,7 @@
 |9|What material to be used to built the robot?|Materials with light weight should be used|O|
 |10|How many instruments simulateneously you want to play?|One instrument is enough|O|
 |11|Which instrument you want to play?|It should play piano|C|
-|12|what should be the range from which robot can be controlled?|5 m radius|c|
+|12|what should be the range from which robot can be controlled?|5 m radius|C|
 |13|In how many days should the robot get ready?|within 45 days it should be completed|C|
 |14|What should be the price?|price should not exceed 2500RS|C|
 |15|How many minutes do you want the robot to perform?|Robot should perform atleast 3 hours|C|
