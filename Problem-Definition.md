@@ -1,14 +1,14 @@
 ### Designers: Vidyashree ,Shridatha
 ### Clients: Soumya, Vinay 
 
-|sl. no.|Questions such as|Requirements| OFC|
+|Sl. no.|Questions such as|Requirements| OFC|
 |-------|-----------------|------------|----|
-|1|what task do you want your robot to perform?|It should play pleasant music|O|
+|1|What task do you want your robot to perform?|It should play pleasant music|O|
 |2|What other features do you want to add?|It should be user friendly|O|
 |3|Why are you looking for robot to perform?|Breakless performance is required|O|
-|4|what is the purpose of design?|to entertain audienes|O|
-|4|how should be the intensity of music?| intensity of the sound should be varied according to music|O|
-|5|what should be the durability of your product?|Long time usage is required|O|
+|4|What is the purpose of design?|Entertainment for audience|O|
+|4|How should be the intensity of music?| Intensity of the sound should be varied according to music|O|
+|5|What should be the durability of your product?|Long time usage is required|O|
 |6|What should be the size of robot?|It should be portable and compact|O|
 |7|What should be the size of piano?|It should be compatible with size of robot|O|
 |8|What material to be used to built the robot?|Materials with light weight should be used|O|
@@ -33,21 +33,22 @@
 ### 1.2 Prioritize the identified design objectives 
 Prepare a list of design objectives priority among various is set through a technique called Pairwise Comparision Chart (PCC)
 
-|_Objectives_|Ease of use|affordable|purpose|Durable|Compatible|quality of music|Score| 
-|----------|-----------|------------|-------|-------|----------|----------------|-----| 
+|_Objectives_|Quality of music|Entertainment purpose|Ease of use|affordable|Durable|Compatible||Score| 
+|------------|-----------|----------|---------------------|-------|----------|----------------|-----| 
+|**Quality of music**|1|1|1|1|1|***|5| 
+|**Entertainment purpose**|1|1|***|1|1|0|4|
 |**Ease of use**|***|0|0|1|1|0|2|
-|**affordable**|1|***|0|1|1|0|3|
-|**purpose**|1|1|***|1|1|0|4|
+|**Affordable**|1|***|0|1|1|0|3|
 |**Durable**|0|0|0|***|1|0|1|
 |**Compatible**|0|0|0|0|***|0|0|
-|**quality of music**|1|1|1|1|1|***|5|
+
 
 
 Rank the objectives in order of decreasing value of  importance in the list is 
-1.quality of music
+1. Quality of music
 2. Affordable
 3. Ease of use
-4. Audible
+4. Entertainment purpose
 5. Durable
 6. Compatible
 
@@ -65,6 +66,10 @@ Based on the information gathered through interaction with client, initial surve
   2. Robot construction should be done within 90 days.
   3. Robot should play atleast 3 hours. 
 
+_Problem definition version 1.2_ 
+
+ For an upcoming event there is a need of robot musician which plays pleasant music using piano (37 keys) to entertain audience which should be durable,Audible,compatible,and made up of light weight materials. The dimension should be 43.44 * 17.4 * 5.6(in cms).The project cost should not exceed 2500 RS,it should play atleast for 3 hours. It should be completed within 45 days.
+
 ### Establish functions 
 1. The robot should record and store the music.
 2. wireless controlled bot.
@@ -74,9 +79,7 @@ Based on the information gathered through interaction with client, initial surve
 6. Along with tone music name should be displayed.
 7. Robot should rotate. 
 
-_Problem definition version 1.2_ 
 
- For an upcoming event there is a need of robot musician which plays pleasant music using piano (37 keys) to entertain audience which should be durable,Audible,compatible,and made up of light weight materials. The dimension should be 43.44 * 17.4 * 5.6(in cms).The project cost should not exceed 2500 RS,it should play atleast for 3 hours. It should be completed within 45 days.
 
 
 
