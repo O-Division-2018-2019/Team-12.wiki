@@ -14,16 +14,17 @@
 |9|What material to be used to built the robot?|Materials with light weight should be used|O|
 |10|How many instruments simulateneously you want to play?|One instrument is enough|O|
 |11|Which instrument you want to play?|It should play piano|C|
-|12|In how many days should the robot get ready?|within 45 days it should be completed|C|
-|13|What should be the price?|price should not exceed 2500RS|C|
-|14|How many minutes do you want the robot to perform?|Robot should perform atleast 3 hours|C|
-|15|What should be the number of keys in piano?|37 keys are required|C| 
-|16|What are the dimensions of piano?|43.44 * 17.4 * 5.6(in cms)|C|
-|17|Do you want to record while playing?|robot should record the music|F| 
-|18|Do you want anything to display?|Display welcome message and song name|F|
-|19|Do you want equilizer?|LED's are required along with equilizer|F|
-|20|Do you want list of songs to be in queue?|music should be played one after another|F|
-|21|Should your robot be mobile or standstill?|It should rotate 360°|F| 
+|12|what should be the range from which robot can be controlled?|5 m radius|c|
+|13|In how many days should the robot get ready?|within 45 days it should be completed|C|
+|14|What should be the price?|price should not exceed 2500RS|C|
+|15|How many minutes do you want the robot to perform?|Robot should perform atleast 3 hours|C|
+|16|What should be the number of keys in piano?|37 keys are required|C| 
+|17|What are the dimensions of piano?|43.44 * 17.4 * 5.6(in cms)|C|
+|18|Do you want to record while playing?|robot should record the music|F| 
+|19|Do you want anything to display?|Display welcome message and song name|F|
+|20|Do you want equilizer?|LED's are required along with equilizer|F|
+|21|Do you want list of songs to be in queue?|music should be played one after another|F|
+|22|Should your robot be mobile or standstill?|It should rotate 360°|F| 
 
 **(O-Objectives,F-functions,C-constraints)**
  
@@ -65,10 +66,11 @@ Based on the information gathered through interaction with client, initial surve
   1. Cost should not exceed 2500 Rs.
   2. Robot construction should be done within 90 days.
   3. Robot should play atleast 3 hours. 
+  4. 5 m should be range to controll robot.
 
 _Problem definition version 1.2_ 
 
- For an upcoming event there is a need of robot musician which plays pleasant music using piano (37 keys) to entertain audience which should be durable,Audible,compatible,and made up of light weight materials. The dimension should be 43.44 * 17.4 * 5.6(in cms).The project cost should not exceed 2500 RS,it should play atleast for 3 hours. It should be completed within 45 days.
+ For an upcoming event there is a need of robot musician which plays pleasant music using piano (37 keys) to entertain audience within 5 m radius, which should be durable,Audible,compatible,and made up of light weight materials. The dimension should be 43.44 * 17.4 * 5.6(in cms).The project cost should not exceed 2500 RS,it should play atleast for 3 hours. It should be completed within 45 days.
 
 ### Establish functions 
 1. The robot should record and store the music.
@@ -84,4 +86,4 @@ _Problem definition version 1.2_
 
 
 _Problem definition version 1.3_  
- Design a wireless controlled robot to play piano of 37 keys and dimension of piano should be 43.44 * 17.4 * 5.6(in cms) so that it is compatible with robot. The robot should be audible and made up of light weight material. It is used for an upcoming event to entertain audience for 3 hours with its pleasant music. The additional features includes equilizer,Displaying welocme message and song name,keep ready next music in queue and it should rotate.The maximum cost should not exceed 2500 RS.
+ Design a wireless controlled robot to play piano of 37 keys and dimension of piano should be 43.44 * 17.4 * 5.6(in cms) so that it is compatible with robot. The robot should be audible and made up of light weight material. It is used for an upcoming event to entertain audience for 3 hours with its pleasant music within in range of 5 m radius. The additional features includes equilizer,Displaying welocme message and song name,keep ready next music in queue and it should rotate.The maximum cost should not exceed 2500 RS.
