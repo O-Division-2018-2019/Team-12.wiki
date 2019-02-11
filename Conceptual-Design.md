@@ -22,4 +22,6 @@ Design a wireless controlled robot to play piano of 37 keys and dimension of pia
 |Equilizer|
 |Display message|
 |Queue next music|
-|Rotate 360°|
+|Rotate 360°| 
+
+## Glass box representation of model in terms of requirements with respect to user actions
