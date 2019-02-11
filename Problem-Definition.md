@@ -14,7 +14,7 @@
 |9|What material to be used to built the robot?|Materials with light weight should be used|O|
 |10|How many instruments simulateneously you want to play?|One instrument is enough|O|
 |11|Which instrument you want to play?|It should play piano|C|
-|12|what should be the range from which robot can be controlled?|5 m radius|C|
+|12|what should be the range from which robot can be controlled?|100 m radius|C|
 |13|In how many days should the robot get ready?|within 45 days it should be completed|C|
 |14|What should be the price?|price should not exceed 2500RS|C|
 |15|How many minutes do you want the robot to perform?|Robot should perform atleast 3 hours|C|
@@ -86,4 +86,4 @@ _Problem definition version 1.2_
 
 
 _Problem definition version 1.3_  
- Design a wireless controlled robot to play piano of 37 keys and dimension of piano should be 43.44 * 17.4 * 5.6(in cms) so that it is compatible with robot. The robot should be audible and made up of light weight material. It is used for an upcoming event to entertain audience for 3 hours with its pleasant music within in range of 5 m radius. The additional features includes equilizer,Displaying welocme message and song name,keep ready next music in queue and it should rotate.The maximum cost should not exceed 2500 RS.
+ Design a wireless controlled robot to play piano of 37 keys and dimension of piano should be 43.44 * 17.4 * 5.6(in cms) so that it is compatible with robot. The robot should be audible and made up of light weight material. It is used for an upcoming event to entertain audience for 3 hours with its pleasant music within in range of 100 m radius. The additional features includes equilizer,Displaying welocme message and song name,keep ready next music in queue and it should rotate.The maximum cost should not exceed 2500 RS.
