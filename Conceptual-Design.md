@@ -18,7 +18,6 @@ Design a wireless controlled robot to play piano of 37 keys and dimension of pia
 ## List Of Functions of robot 
 |Function|
 |-------|
-|Recording Music|
 |Wireless control|
 |Equilizer|
 |Display message|
