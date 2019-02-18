@@ -43,3 +43,17 @@ Design a wireless controlled robot to play piano of 37 keys and dimension of pia
 |5|Indicator|Buzzer|LED|Vibration|-|
 |6|Movement of Slider|Free sliding wheel|Rack and pinion|Belt drive|Linkage mechanism|
 
+## Selected Designs 
+
+1. 
+![](https://user-images.githubusercontent.com/47130852/52946677-92a86380-339a-11e9-911b-06045a88a598.jpg) 
+
+2. 
+![](https://user-images.githubusercontent.com/47130852/52946678-92a86380-339a-11e9-899c-cd642b29071b.jpg) 
+
+3. 
+![](https://user-images.githubusercontent.com/47130852/52947008-840e7c00-339b-11e9-8c69-bddb73988674.jpg) 
+
+4. 
+![](https://user-images.githubusercontent.com/47130852/52946942-4a3d7580-339b-11e9-8793-fe97dcc6b364.jpg) 
+
