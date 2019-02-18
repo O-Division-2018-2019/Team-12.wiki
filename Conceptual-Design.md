@@ -36,7 +36,7 @@ Design a wireless controlled robot to play piano of 37 keys and dimension of pia
 ## Morphological Chart 
 |Sl. no.|Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |-------|--------|------|------|------|------|
-|1|Wireless|Bluetooth|Wi-Fi|GSM|LAN|
+|1|Wireless|Bluetooth|Wi-Fi|GSM|IR remote|
 |2|Display|LCD|QLED|Plasma|laptop|
 |3|Equilizer|Bar|Waves|LED sequence|Parametric|
 |4|Playing keys|Single fingered arm|Fishing Pole Rails|Arm at the front|Mounted arm|
