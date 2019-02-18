@@ -19,9 +19,27 @@ Design a wireless controlled robot to play piano of 37 keys and dimension of pia
 |Function|
 |-------|
 |Wireless control|
+|Indicator|
 |Equilizer|
 |Display message|
-|Queue next music|
-|Rotate 360°| 
+|Playing music| 
+|Movement of Slider|
 
-## Glass box representation of model in terms of requirements with respect to user actions
+## Functional Tree 
+![](https://user-images.githubusercontent.com/47130704/52932407-983f8280-3375-11e9-99f8-098d73b6cec1.JPG) 
+
+
+## Glass box representation of model in terms of requirements with respect to user actions 
+
+![](https://user-images.githubusercontent.com/47130704/52932408-98d81900-3375-11e9-9fd0-217eadadf305.JPG) 
+
+## Morphological Chart 
+|Sl. no.|Function|Mean 1|Mean 2|Mean 3|Mean 4|
+|-------|--------|------|------|------|------|
+|1|Wireless|Bluetooth|Wi-Fi|GSM|LAN|
+|2|Display|LCD|QLED|Plasma|laptop|
+|3|Equilizer|Bar|Waves|LED sequence|Parametric|
+|4|Playing keys|Servo motors|Fishing Pole Rails|
+|5|Indicator|Buzzer|LED|-|-|
+|6|Movement of Slider|Free sliding|Rack and pinion|Belt drive|stepper motor|
+
