@@ -41,5 +41,5 @@ Design a wireless controlled robot to play piano of 37 keys and dimension of pia
 |3|Equilizer|Bar|Waves|LED sequence|Parametric|
 |4|Playing keys|Single fingered arm|Fishing Pole Rails|Arm at the front|Mounted arm|
 |5|Indicator|Buzzer|LED|Vibration|-|
-|6|Movement of Slider|Free sliding|Rack and pinion|Belt drive|stepper motor|
+|6|Movement of Slider|Free sliding|Rack and pinion|Belt drive|Linkage mechanism|
 
