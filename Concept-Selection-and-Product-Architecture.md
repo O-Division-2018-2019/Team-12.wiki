@@ -47,3 +47,16 @@ Justifications
 ||Affordable|0|
 ||Compatible|-|
 ||Durable|0|
+|3|Quality of music||
+||Entertainment purpose||
+||Ease of use||
+||Affordable||
+||Compatible||
+||Durable||
+|4|Quality of music|0|
+||Entertainment purpose|+|
+||Ease of use|0|
+||Affordable|--|
+||Compatible|-|
+||Durable|++|
+
