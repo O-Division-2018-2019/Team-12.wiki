@@ -29,3 +29,21 @@
 |**+ SCORE**||11|09||12|
 |**- SCORE**||32|23||13|
 |**TOTAL**||-21|-14|0|-1|
+
+
+Justifications 
+
+|Design idea no.|Objective|Score given|Justifcation| 
+|---------------|---------|-----------|------------| 
+|1|Quality of music|+|
+||Entertainment purpose|--|
+||Ease of use|-
+||Affordable|--|
+||Compatible|0|
+||Durable|+|
+|2|Quality of music|+|
+||Entertainment purpose|-|
+||Ease of use|--|
+||Affordable|0|
+||Compatible|-|
+||Durable|0|
