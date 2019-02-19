@@ -26,6 +26,6 @@
 | Affordable|5|||DATUM||
 |Compatible|3|||DATUM||
 |Durable |2|||DATUM||
-|**+ SCORE**|
-|**- SCORE**|
-|**TOTAL**|
+|**+ SCORE**||||-|
+|**- SCORE**||||-|
+|**TOTAL**||||0|
