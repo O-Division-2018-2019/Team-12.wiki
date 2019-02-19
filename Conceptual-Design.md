@@ -31,7 +31,7 @@ Design a wireless controlled robot to play piano of 37 keys and dimension of pia
 
 ## Glass box representation of model in terms of requirements with respect to user actions 
 
-![](https://user-images.githubusercontent.com/47130704/52932408-98d81900-3375-11e9-9fd0-217eadadf305.JPG) 
+![](https://user-images.githubusercontent.com/47130704/53001396-7ebf3900-3450-11e9-830b-98c24ce07065.jpg) 
 
 ## Morphological Chart 
 |Sl. no.|Function|Mean 1|Mean 2|Mean 3|Mean 4|
