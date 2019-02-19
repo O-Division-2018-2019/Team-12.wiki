@@ -45,6 +45,7 @@ Design a wireless controlled robot to play piano of 37 keys and dimension of pia
 
 ## Selected Designs 
 
+
 ### Design 1 
 ![](https://user-images.githubusercontent.com/47130852/52946677-92a86380-339a-11e9-911b-06045a88a598.jpg) 
 
@@ -64,7 +65,7 @@ Design a wireless controlled robot to play piano of 37 keys and dimension of pia
 
 ### Design 3 
 
-![](https://user-images.githubusercontent.com/47130852/52988365-ef506080-3424-11e9-813d-953f8b74136f.jpeg)
+![](https://user-images.githubusercontent.com/47130704/53002690-48cf8400-3453-11e9-91d0-e21a2c415c03.jpeg)
 
 * Fish and Pole rails
 * Linkage mechanism,Pin joint
@@ -73,7 +74,7 @@ Design a wireless controlled robot to play piano of 37 keys and dimension of pia
 
 ### Design 4
 
-![](https://user-images.githubusercontent.com/47130852/52988364-eeb7ca00-3424-11e9-980a-940da2f8f4bb.jpeg)
+![](https://user-images.githubusercontent.com/47130704/53002686-479e5700-3453-11e9-8fc2-494d5d27889b.jpeg)
 
 * Fixed Arm
 * DC motor,Gear
