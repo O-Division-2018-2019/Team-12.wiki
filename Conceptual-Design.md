@@ -8,9 +8,9 @@ Design a wireless controlled robot to play piano of 37 keys and dimension of pia
 ## List of Inputs and Outputs of robot 
 |   Inputs   |   Outputs  | 
 |------------|------------| 
-|Electric Power|Music|
-|Program Code|Controlled Output|
-|LED|Equilizer| 
+|Electric Power|Sound Energy|
+||Controlled Output|
+||Equilizer| 
 
 ## Black Box representation of the model 
 ![](https://user-images.githubusercontent.com/47130704/52987018-93370d80-341f-11e9-86dc-bc60e80d3f7f.jpg) 
@@ -18,7 +18,7 @@ Design a wireless controlled robot to play piano of 37 keys and dimension of pia
 ## List Of Functions of robot 
 |Function|
 |-------|
-|Wireless control|
+|User Input|
 |Indicator|
 |Equilizer|
 |Display message|
@@ -36,7 +36,7 @@ Design a wireless controlled robot to play piano of 37 keys and dimension of pia
 ## Morphological Chart 
 |Sl. no.|Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |-------|--------|------|------|------|------|
-|1|Wireless|Bluetooth|Wi-Fi|GSM|IR remote|
+|1|User Input|Bluetooth|Wi-Fi|GSM|IR remote|
 |2|Display|LCD|QLED|Plasma|laptop|
 |3|Equilizer|Bar|Waves|LED sequence|Parametric|
 |4|Playing keys|Single fingered arm|Fishing Pole Rails|Five fingered arm|Mounted arm|
