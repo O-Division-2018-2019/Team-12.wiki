@@ -9,10 +9,11 @@ Design a wireless controlled robot to play piano of 37 keys and dimension of pia
 |   Inputs   |   Outputs  | 
 |------------|------------| 
 |Electric Power|Sound Energy|
+|Select music|Play music|
 
 
 ## Black Box representation of the model 
-![](https://user-images.githubusercontent.com/47130704/52987018-93370d80-341f-11e9-86dc-bc60e80d3f7f.jpg) 
+![](https://user-images.githubusercontent.com/47130704/52991451-c8992680-3432-11e9-91cb-c39dc2d5cd27.jpg) 
 
 ## List Of Functions of robot 
 |Function|
