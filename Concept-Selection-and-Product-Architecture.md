@@ -19,13 +19,13 @@
 
 ## PUGH chart 
 |Objectives|Weightage|Design idea 1|Design idea 2|Design idea 3|Design idea 4|
-|----------|---------|-
-|Quality of music|9|
-|Entertainment purpose|8|
-|Ease of use|6|
-| Affordable|5|
-|Compatible|3|
-|Durable |2|
-|**+ Score**|
-|**- Score**|
-|**total**|
+|----------|---------|-------------|-------------|-------------|-------------|
+|Quality of music|9|||DATUM||
+|Entertainment purpose|8|||DATUM||
+|Ease of use|6|||DATUM||
+| Affordable|5|||DATUM||
+|Compatible|3|||DATUM||
+|Durable |2|||DATUM||
+|**+ SCORE**|
+|**- SCORE**|
+|**TOTAL**|
