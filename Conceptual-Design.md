@@ -26,7 +26,7 @@ Design a wireless controlled robot to play piano of 37 keys and dimension of pia
 |Movement of Slider|
 
 ## Functional Tree 
-![](https://user-images.githubusercontent.com/47130704/52932407-983f8280-3375-11e9-99f8-098d73b6cec1.JPG) 
+![](https://user-images.githubusercontent.com/47130704/53000888-60a50900-344f-11e9-99c3-c610c1d19c2c.jpg) 
 
 
 ## Glass box representation of model in terms of requirements with respect to user actions 
