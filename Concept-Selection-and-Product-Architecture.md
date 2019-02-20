@@ -93,5 +93,9 @@
 |Data interaction|Yes|Yes|
 |Material interaction|No|Yes|
 |Spatial interaction|Yes|No|
+
+Explanation:
+
+
  
  
