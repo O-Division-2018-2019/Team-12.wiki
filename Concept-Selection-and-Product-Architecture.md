@@ -75,3 +75,7 @@
 
 
 ## 8.System interaction details table(for all the subsystems)
+ 
+  Interaction details:
+
+ 
