@@ -87,7 +87,8 @@
 
   Spatial interactions: Geometrical dimensions, degrees of freedom, tolerances and constraints that must be maintained between the subsystems. 
  
-|          Sub system 1                 |  
+|          Sub system 1                 |
+|---------------------------------------|  
 |Interactions|Sub system 2 |Sub system 3|
 |------------|-------------|------------|
 |Energy interaction|Yes|Yes|
