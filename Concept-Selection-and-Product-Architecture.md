@@ -77,5 +77,12 @@
 ## 8.System interaction details table(for all the subsystems)
  
   Interaction details:
+  
 
+  Material interactions:Solids, Liquids and gases that flow from one subsystem to next.
+  
+  Energy interactions:Energies that must be transmitted or shielded between subsystems.
+
+  
+ 
  
