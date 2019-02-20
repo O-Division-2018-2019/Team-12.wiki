@@ -86,6 +86,7 @@
   Data interactions: Signals (tactile, acoustic, electrical, visual, etc.) that must be processed from one sub system to the next.
 
   Spatial interactions: Geometrical dimensions, degrees of freedom, tolerances and constraints that must be maintained between the subsystems. 
+||
 
   
  
