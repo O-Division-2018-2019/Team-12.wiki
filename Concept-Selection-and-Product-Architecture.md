@@ -74,4 +74,4 @@
 |3|Play music|
 
 
-
+## 8.System interaction details table(for all the subsystems)
