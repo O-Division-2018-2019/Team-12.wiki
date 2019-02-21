@@ -38,27 +38,27 @@
 |1|Quality of music|+|As the robot has 10 fingers more number of tunes can be played.|
 ||Entertainment purpose|--|It don't have any extra functions like LED so it may fail to enteratian audience.|
 ||Ease of use|-|It has little bit complexity so user may face problems while playing.| 
-||Affordable|--|As it is having 10 fingers it may cost more.|
+||Affordable|--|Use of standard materials required|
 ||Compatible|0|As it has ten fingers it is compatible with piano size.|
-||Durable|+|Fingers are made up of steel so it is more durable.|
-|2|Quality of music|+|The robot having 5 fingers may play more accurate music than bot with 1 finger.|
+||Durable|++|Fingers are made up of steel so it is more durable.|
+|2|Quality of music|+|The robot can play both black and white keys|
 ||Entertainment purpose|+|As it is having equilizer it gives more entertainment|
 ||Ease of use|--|Bot with 5 fingers is difficult to use when compared to bot with 1 finger.|
-||Affordable|-|It needs 5 motors and etc so it costs more.|
-||Compatible|-|As it has 5 fingers it is compatible with piano comparetively.|
-||Durable|0|Fingers are made up of wood their is chance of breaking.|
+||Affordable|-|It needs 5 motors and requires IR sensor.|
+||Compatible|-|As it has 5 fingers it is compatible with piano comparitively.|
+||Durable|0|Fingers are made up of wood there is chance of breaking.|
 |3|Quality of music||
 ||Entertainment purpose||
 ||Ease of use||
 ||Affordable||
 ||Compatible||
 ||Durable||
-|4|Quality of music|0|Though it has arms but it need to move and it is bot it takes time.|
+|4|Quality of music|0|along with arms robot also moves,requires more time|
 ||Entertainment purpose|+|It has human like apperance|
-||Ease of use|0|All are familiar with gears so it is easy to handle.|
-||Affordable|--|Gears are used so it may cost more.|
-||Compatible|-|Arms are attached to bot so it is compatible with piano size.| 
-||Durable|++| bot is made up of steel so it is durable. |
+||Ease of use|0|Manual buttons are used for interaction|
+||Affordable|--|More Gears are used.|
+||Compatible|-|Robot moves throughout keyboard| 
+||Durable|+| Keys are more durable |
 
 ## 4. Selected Design is 3 
 
@@ -76,17 +76,18 @@
 
 ## 8.System interaction details table(for all the subsystems)
  
-  Interaction details:
+  _Interaction details:_
   
 
-  Material interactions: Solids, Liquids and gases that flow from one subsystem to next.
+  **Material interactions**: Solids, Liquids and gases that flow from one subsystem to next.
   
-  Energy interactions: Energies that must be transmitted or shielded between subsystems.
+  **Energy interactions**: Energies that must be transmitted or shielded between subsystems.
 
-  Data interactions: Signals (tactile, acoustic, electrical, visual, etc.) that must be processed from one sub system to the next.
+  **Data interactions**: Signals (tactile, acoustic, electrical, visual, etc.) that must be processed from one sub system to the next.
 
-  Spatial interactions: Geometrical dimensions, degrees of freedom, tolerances and constraints that must be maintained between the subsystems. 
- 
+  **Spatial interactions**: Geometrical dimensions, degrees of freedom, tolerances and constraints that must be maintained between the subsystems. 
+   
+                     **Sub-system 1**
   
 |Interactions|Sub system 2 |Sub system 3 |
 |------------|-------------|------------|
@@ -95,8 +96,9 @@
 |Material interaction|No|Yes|
 |Spatial interaction|Yes|No|
 
-Explanation:
- 
+  
+                     **Sub-system 2**
+    
 |Interactions|Sub system 1 |Sub system 3 |
 |------------|-------------|-------------|
 |Energy interaction|Yes|Yes|
@@ -104,8 +106,8 @@ Explanation:
 |Material interaction|No|No|
 |Spatial interaction|Yes|No|
 
-Explanation:
-
+                       **Sub-system 3**
+ 
 |Interactions|Sub system 1 |Sub system 2 |
 |------------|-------------|-------------|
 |Energy interaction|Yes|Yes|
@@ -113,7 +115,6 @@ Explanation:
 |Material interaction|Yes|No|
 |Spatial interaction|No|No|
 
-Explanation:
 
 
 
