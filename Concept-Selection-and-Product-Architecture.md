@@ -25,7 +25,7 @@
 |Ease of use|6|-|--|DATUM|0|
 | Affordable|5|--|0|DATUM|--|
 |Compatible|3|0|-|DATUM|-|
-|Durable |2|+|0|DATUM|++|
+|Durable |2|++|0|DATUM|+|
 |**+ SCORE**||11|09||12|
 |**- SCORE**||32|23||13|
 |**TOTAL**||-21|-14|0|-1|
@@ -42,7 +42,7 @@
 ||Compatible|0|As it has ten fingers it is compatible with piano size.|
 ||Durable|+|Fingers are made up of steel so it is more durable.|
 |2|Quality of music|+|The robot having 5 fingers may play more accurate music than bot with 1 finger.|
-||Entertainment purpose|+|As it is having equilizer it may entertain more than design 3.|
+||Entertainment purpose|+|As it is having equilizer it gives more entertainment|
 ||Ease of use|--|Bot with 5 fingers is difficult to use when compared to bot with 1 finger.|
 ||Affordable|-|It needs 5 motors and etc so it costs more.|
 ||Compatible|-|As it has 5 fingers it is compatible with piano comparetively.|
@@ -54,7 +54,7 @@
 ||Compatible||
 ||Durable||
 |4|Quality of music|0|Though it has arms but it need to move and it is bot it takes time.|
-||Entertainment purpose|+|It has so many arms and extra functions like LED it may entertain more comparatively.|
+||Entertainment purpose|+|It has human like apperance|
 ||Ease of use|0|All are familiar with gears so it is easy to handle.|
 ||Affordable|--|Gears are used so it may cost more.|
 ||Compatible|-|Arms are attached to bot so it is compatible with piano size.| 
