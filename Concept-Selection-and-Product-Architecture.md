@@ -96,6 +96,8 @@
 |Material interaction|No|No|
 |Spatial interaction|No|No|
 
+Explanation:There is a energy interaction between user input and notification since there is a transmission of power.The given input is taken as a data and the output is given in the form of display.To play the music electrical energy is converted into sound energy.The given data is taken as the input to play the selected music.There is no material interaction or spatial interaction between the user input and to play the music.
+
   
                      Sub-system 2
     
@@ -106,6 +108,7 @@
 |Material interaction|No|No|
 |Spatial interaction|No|No|
 
+Explanation
                        Sub-system 3
  
 |Interactions|Sub system 1 |Sub system 2 |
