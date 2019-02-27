@@ -97,6 +97,7 @@
 |Spatial interaction|No|No|
 
 
+
 Explanation:There is a energy interaction between user input and notification since there is a transmission of power.The given input is taken as a data and the output is given in the form of display.To play the music electrical energy is converted into sound energy.The given data is taken as the input to play the selected music.There is no material interaction or spatial interaction between the user input and to play the music.
 
 
@@ -111,7 +112,9 @@ Explanation:There is a energy interaction between user input and notification si
 |Spatial interaction|No|No|
 
 
-Explanation:Since electrical energy remains the same there is no energy interaction between input and the notification.LED blinks only when the program is executed which is given by the input.
+
+Explanation:There is a data interaction between notification and play music as LED turns on the music starts to play.Since electrical energy remains the same there is no energy interaction between notification and input.
+
 
 
                        Sub-system 3
@@ -122,6 +125,9 @@ Explanation:Since electrical energy remains the same there is no energy interact
 |Data interaction|Yes|Yes|
 |Material interaction|No|No|
 |Spatial interaction|No|Yes|
+
+
+
 
 
 
