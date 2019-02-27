@@ -93,27 +93,27 @@
 |------------|-------------|------------|
 |Energy interaction|Yes|Yes|
 |Data interaction|Yes|Yes|
-|Material interaction|No|Yes|
-|Spatial interaction|Yes|No|
+|Material interaction|No|No|
+|Spatial interaction|No|No|
 
   
                      Sub-system 2
     
 |Interactions|Sub system 1 |Sub system 3 |
 |------------|-------------|-------------|
-|Energy interaction|Yes|Yes|
-|Data interaction|Yes|Yes|
+|Energy interaction|No|No|
+|Data interaction|No|Yes|
 |Material interaction|No|No|
-|Spatial interaction|Yes|No|
+|Spatial interaction|No|No|
 
                        Sub-system 3
  
 |Interactions|Sub system 1 |Sub system 2 |
 |------------|-------------|-------------|
-|Energy interaction|Yes|Yes|
+|Energy interaction|No|Yes|
 |Data interaction|Yes|Yes|
-|Material interaction|Yes|No|
-|Spatial interaction|No|No|
+|Material interaction|No|No|
+|Spatial interaction|No|Yes|
 
 
 
