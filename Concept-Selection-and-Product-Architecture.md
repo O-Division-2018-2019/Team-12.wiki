@@ -94,10 +94,10 @@
 |Energy interaction|Yes|Yes|
 |Data interaction|Yes|Yes|
 |Material interaction|No|No|
-|Spatial interaction|No|No|
+|Spatial interaction|Yes|Yes|
 
 
-There is a energy interaction between user input and notification since there is a transmission of power.The given input is taken as a data and the output is given in the form of display.To play the music electrical energy is converted into sound energy.The given data is taken as the input to play the selected music.There is no material interaction or spatial interaction between the user input and to play the music.
+There is a energy interaction between user input and notification since there is a transmission of power.The given input is taken as a data and the output is given in the form of display.To play the music electrical energy is converted into sound energy.The given data is taken as the input to play the selected music.There is no material interaction between the user input and to play the music.All the sub systems are spatially interconnected.
 
 
   
@@ -108,11 +108,11 @@ There is a energy interaction between user input and notification since there is
 |Energy interaction|Yes|No|
 |Data interaction|No|Yes|
 |Material interaction|No|No|
-|Spatial interaction|No|No|
+|Spatial interaction|Yes|Yes|
 
 
 
-Explanation:There is a data interaction between notification and play music as LED turns on the music starts to play.There is electricity transfer between notification and input. There is no flow of materials and also spatial interaction.
+There is a data interaction between notification and play music as LED turns on the music starts to play.There is electricity transfer between notification and input. There is no flow of materials. All the sub systems are spatially interconnected.
 
 
 
@@ -123,8 +123,10 @@ Explanation:There is a data interaction between notification and play music as L
 |Energy interaction|No|Yes|
 |Data interaction|Yes|Yes|
 |Material interaction|No|No|
-|Spatial interaction|No|Yes|
+|Spatial interaction|Yes|Yes|
 
+
+To notify user at the end of each music by displaying music energy interaction is required. To play next music and maintain equilizer data interaction is required.All the sub systems are spatially interconnected.
 
 
 
