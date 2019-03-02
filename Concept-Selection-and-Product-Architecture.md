@@ -87,9 +87,9 @@
 
   **Spatial interactions**: Geometrical dimensions, degrees of freedom, tolerances and constraints that must be maintained between the subsystems. 
    
-                     Sub-system 1
+                     User Input
   
-|Interactions|Sub system 2 |Sub system 3 |
+|Interactions|Notification |Play Music |
 |------------|-------------|------------|
 |Energy interaction|Yes|Yes|
 |Data interaction|Yes|Yes|
@@ -97,29 +97,28 @@
 |Spatial interaction|No|No|
 
 
-
-Explanation:There is a energy interaction between user input and notification since there is a transmission of power.The given input is taken as a data and the output is given in the form of display.To play the music electrical energy is converted into sound energy.The given data is taken as the input to play the selected music.There is no material interaction or spatial interaction between the user input and to play the music.
+There is a energy interaction between user input and notification since there is a transmission of power.The given input is taken as a data and the output is given in the form of display.To play the music electrical energy is converted into sound energy.The given data is taken as the input to play the selected music.There is no material interaction or spatial interaction between the user input and to play the music.
 
 
   
-                     Sub-system 2
+                     Notification
     
-|Interactions|Sub system 1 |Sub system 3 |
+|Interactions| User Input |Play Music |
 |------------|-------------|-------------|
-|Energy interaction|No|No|
+|Energy interaction|Yes|No|
 |Data interaction|No|Yes|
 |Material interaction|No|No|
 |Spatial interaction|No|No|
 
 
 
-Explanation:There is a data interaction between notification and play music as LED turns on the music starts to play.Since electrical energy remains the same there is no energy interaction between notification and input.
+Explanation:There is a data interaction between notification and play music as LED turns on the music starts to play.There is electricity transfer between notification and input. There is no flow of materials and also spatial interaction.
 
 
 
-                       Sub-system 3
+                      Play Music
  
-|Interactions|Sub system 1 |Sub system 2 |
+|Interactions|User Input |Notification |
 |------------|-------------|-------------|
 |Energy interaction|No|Yes|
 |Data interaction|Yes|Yes|
