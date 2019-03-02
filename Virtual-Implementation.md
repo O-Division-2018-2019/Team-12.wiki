@@ -13,5 +13,8 @@
 |5|Fishing pole rails|Chop Sticks and nuts bolts|(12cm * 5cm)|1|cutting and drilling holes|
 |6|Wooden pieces|Plywood|5cm * 5cm|5| cutting and drilling holes|
 |7|Micro Controller|Arduino Mega|AT2560|1|-|
-|8|Servo Motor|-|TS-53|1|-|
-|9|Servo Motor|-|
+|8|Servo Motor TS-53|-|4.8V, 3.02 kg-cm|1|-|
+|9|Servo Motor SG-90|-|4.8V, 1.8 kg-cm|1|-|
+|10|LED matrix|LED's, resistor, breadboard|LED's RGYB colours, 1k resistor, breadboard|22,22,1|-|
+|11|LCD module|LCD 1602|16 characters * 2 lines, 5V|1|-|
+|12|Wi-Fi module|ESP8266|32 bit MCU, 2.4 GHz support, leakage current 5mA|1|-|
