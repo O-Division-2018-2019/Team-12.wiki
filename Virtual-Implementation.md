@@ -4,7 +4,7 @@
 
 
 ## Bill of Materials(BOM)  
-|sl. no.|Part Name|Material with which part is made of|Description|Quantity|Fabrication|
+|Sl. no.|Part Name|Material with which part is made of|Description|Quantity|Fabrication|
 |-------|---------|-----------------------------------|-----------|--------|-----------|
 |1|Housing|Acrylic sheet|high quality and thickness (20cm * 36cm * 5cm)|1|Cutting|
 |2|Sliding rollers|Aluminium/steel|5cm diameter and 18cm in length|2|drilling holes|
