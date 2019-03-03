@@ -17,4 +17,4 @@
 |9|Servo Motor SG-90|-|4.8V, 1.8 kg-cm|1|-|
 |10|LED matrix|LED's, resistor, breadboard|LED's RGYB colours, 1k resistor, breadboard|22,22,1|-|
 |11|LCD module|LCD 1602|16 characters * 2 lines, 5V|1|-|
-|12|Wi-Fi module|ESP8266|32 bit MCU, 2.4 GHz support, leakage current 5mA|1|-|
+|12|Bluetooth module|HC-05|32 bit MCU, 2.4 GHz support, leakage current 5mA|1|-|
