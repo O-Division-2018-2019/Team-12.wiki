@@ -17,4 +17,15 @@
 |9|Servo Motor SG-90|-|4.8V, 1.8 kg-cm|1|-|
 |10|LED matrix|LED's, resistor, breadboard|LED's RGYB colours, 1k resistor, breadboard|22,22,1|-|
 |11|LCD module|LCD 1602|16 characters * 2 lines, 5V|1|-|
-|12|Bluetooth module|HC-05|32 bit MCU, 2.4 GHz support, leakage current 5mA|1|-|
+|12|Bluetooth module|HC-05|32 bit MCU, 2.4 GHz support, leakage current 5mA|1|-| 
+
+## Electronic Circuit Diagrams of Sub systems
+### 1. User Input
+ ![](https://user-images.githubusercontent.com/47130704/53712792-55e66d00-3e6e-11e9-9049-15859e0f3cfd.jpg)
+
+### 2. Notification 
+   ![](https://user-images.githubusercontent.com/47130704/53712817-7adae000-3e6e-11e9-9e5b-a305c3efb8dd.jpg) 
+
+### 3. Play Music 
+   ![](https://user-images.githubusercontent.com/47130704/53712834-9c3bcc00-3e6e-11e9-83a8-adce62288cf3.jpg)  
+
