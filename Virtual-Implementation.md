@@ -28,7 +28,6 @@
 |1|Sliding rollers|Aluminium/steel|5cm diameter and 34cm in length|2|drilling holes| 
 |2|Flashing|Aluminium/steel and nuts bolts| (7cm * 5cm)|2|cutting and drilling holes| 
 |3|Fishing pole rails|Chop Sticks and nuts bolts|(12cm * 5cm)|1|cutting and drilling holes| 
-|4|LCD module|LCD 1602|16 characters * 2 lines, 5V|1|-| 
 
 **3. Notification**
 
