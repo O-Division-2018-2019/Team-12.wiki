@@ -10,7 +10,7 @@
 
 
 ## Bill of Materials(BOM) of subsystems
-**1. User Input** 
+### 1. User Input
 
 |Sl. no.|Part Name|Material with which part is made of|Description|Quantity|Fabrication| 
 |-------|---------|-----------------------------------|-----------|--------|-----------| 
@@ -21,7 +21,7 @@
 |5|Bluetooth module|HC-05|32 bit MCU, 2.4 GHz support, leakage current 5mA|1|-| 
 
 
-**2. Playing Music** 
+### 2. Playing Music 
 
 |Sl. no.|Part Name|Material with which part is made of|Description|Quantity|Fabrication| 
 |-------|---------|-----------------------------------|-----------|--------|-----------| 
@@ -29,7 +29,7 @@
 |2|Flashing|Aluminium/steel and nuts bolts| (7cm * 5cm)|2|cutting and drilling holes| 
 |3|Fishing pole rails|Chop Sticks and nuts bolts|(12cm * 5cm)|1|cutting and drilling holes| 
 
-**3. Notification**
+### 3. Notification
 
 |Sl. no.|Part Name|Material with which part is made of|Description|Quantity|Fabrication| 
 |-------|---------|-----------------------------------|-----------|--------|-----------| 
@@ -47,11 +47,11 @@
 ### 1. User Input
  ![](https://user-images.githubusercontent.com/47130704/53712792-55e66d00-3e6e-11e9-9049-15859e0f3cfd.jpg)
 
-### 2. Notification 
-   ![](https://user-images.githubusercontent.com/47130704/53712817-7adae000-3e6e-11e9-9e5b-a305c3efb8dd.jpg) 
-
-### 3. Play Music 
+### 2. Play Music 
    ![](https://user-images.githubusercontent.com/47130704/54074512-1f1eb580-42b9-11e9-8e24-9168b22952bd.jpg)  
+
+### 3. Notification 
+   ![](https://user-images.githubusercontent.com/47130704/53712817-7adae000-3e6e-11e9-9e5b-a305c3efb8dd.jpg) 
 
 # Virtual Integration 
 ## Assembly of 3D modelling 
