@@ -53,6 +53,17 @@
 ### 3. Notification 
    ![](https://user-images.githubusercontent.com/47130704/54074865-f77e1c00-42bd-11e9-8470-742ec5cd45d8.jpg) 
 
+## Flow chart of sub systems 
+
+ ### 1. User Input 
+![](https://user-images.githubusercontent.com/47130704/54075103-234ed100-42c1-11e9-8109-bfc93876b6ff.jpg) 
+
+### 2. Play Music 
+![](https://user-images.githubusercontent.com/47130704/54075129-7e80c380-42c1-11e9-8079-652fb730fff4.jpg)
+
+### 3. Notification 
+![](https://user-images.githubusercontent.com/47130704/54075137-96584780-42c1-11e9-983a-69eba178ec8c.jpg)
+
 # Virtual Integration 
 ## Assembly of 3D modelling 
 
