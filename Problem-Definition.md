@@ -1,6 +1,4 @@
-### Designers: Vidyashree ,Shridatha
-### Clients: Soumya, Vinay 
-
+ 
 |Sl. no.|Questions such as|Requirements| OFC|
 |-------|-----------------|------------|----|
 |1|What task do you want your robot to perform?|It should play pleasant music|O|
