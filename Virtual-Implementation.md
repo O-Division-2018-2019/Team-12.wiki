@@ -45,13 +45,13 @@
 
 ## Electronic Circuit Diagrams of Sub systems
 ### 1. User Input
- ![](https://user-images.githubusercontent.com/47130704/53712792-55e66d00-3e6e-11e9-9049-15859e0f3cfd.jpg)
+ ![](https://user-images.githubusercontent.com/47130704/54074859-dc131100-42bd-11e9-99d2-3e498252df74.jpg)
 
 ### 2. Play Music 
    ![](https://user-images.githubusercontent.com/47130704/54074512-1f1eb580-42b9-11e9-8e24-9168b22952bd.jpg)  
 
 ### 3. Notification 
-   ![](https://user-images.githubusercontent.com/47130704/53712817-7adae000-3e6e-11e9-9e5b-a305c3efb8dd.jpg) 
+   ![](https://user-images.githubusercontent.com/47130704/54074865-f77e1c00-42bd-11e9-8470-742ec5cd45d8.jpg) 
 
 # Virtual Integration 
 ## Assembly of 3D modelling 
