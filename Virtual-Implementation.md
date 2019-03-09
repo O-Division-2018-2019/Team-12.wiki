@@ -73,4 +73,8 @@
 |10|LED matrix(Equilizer)|LED's, resistor, breadboard|LED's RGYB colours, 1k resistor, breadboard|22,22,1|-|
 |11|LCD module|LCD 1602|16 characters * 2 lines, 5V|1|-|
 |12|Bluetooth module|HC-05|32 bit MCU, 2.4 GHz support, leakage current 5mA|1|-| 
+
+## Electronic circuit Diagram 
+![](https://user-images.githubusercontent.com/47130704/54075014-b71f9d80-42bf-11e9-8481-a82626710bf4.jpg) 
+ 
  
