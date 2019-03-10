@@ -20,6 +20,8 @@
 |3|Servo Motor SG-90|-|4.8V, 1.8 kg-cm|1|-|
 |4|LCD module|LCD 1602|16 characters * 2 lines, 5V|1|-|
 |5|Bluetooth module|HC-05|32 bit MCU, 2.4 GHz support, leakage current 5mA|1|-| 
+|6| Potentiometer|-|10k ohms, 0.3W power rating|1|-|
+|7|Jumper wires|-|tinned copper wires|14|-|
 
 
 ### 2. Playing Music 
@@ -29,6 +31,7 @@
 |1|Sliding rollers|Aluminium/steel|5cm diameter and 34cm in length|2|drilling holes| 
 |2|Flashing|Aluminium/steel and nuts bolts| (7cm * 5cm)|2|cutting and drilling holes| 
 |3|Fishing pole rails|Chop Sticks and nuts bolts|(12cm * 5cm)|1|cutting and drilling holes| 
+|4|Jumper wires|-|tinned copper wires|8|-|
 
 ### 3. Notification
 
@@ -39,7 +42,7 @@
 |3|Breadboard|-|Solderless board|1|-|
 |4|LCD module|LCD 1602|16 characters * 2 lines, 5V|1|-|
 |5|Servo Motor TS-53|-|4.8V, 3.02 kg-cm|1|-| 
- 
+|6|Jumper wires|-|tinned copper wires|3|-|
 
 
 
@@ -86,6 +89,7 @@
 |10|LED matrix(Equilizer)|LED's, resistor, breadboard|LED's RGYB colours, 1k resistor, breadboard|22,22,1|-|
 |11|LCD module|LCD 1602|16 characters * 2 lines, 5V|1|-|
 |12|Bluetooth module|HC-05|32 bit MCU, 2.4 GHz support, leakage current 5mA|1|-| 
+|13|Jumper wires|-|tinned copper wires|28|-|
 
 ## Electronic circuit Diagram 
 ![](https://user-images.githubusercontent.com/47130704/54075014-b71f9d80-42bf-11e9-8481-a82626710bf4.jpg) 
