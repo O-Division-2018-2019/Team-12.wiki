@@ -87,5 +87,8 @@
 
 ## Electronic circuit Diagram 
 ![](https://user-images.githubusercontent.com/47130704/54075014-b71f9d80-42bf-11e9-8481-a82626710bf4.jpg) 
+
+## Flow Chart 
+![](https://user-images.githubusercontent.com/47130704/54081177-61caa700-4326-11e9-9c5e-28ec1a2d465a.jpg)
  
  
