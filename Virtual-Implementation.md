@@ -67,6 +67,7 @@
 
 # Virtual Integration 
 ## Assembly of 3D modelling 
+![](https://user-images.githubusercontent.com/47130704/54083666-a701cf80-434c-11e9-9124-c53b84244a4a.jpg)
 
 
 ## Bill of Materials(BOM) 
