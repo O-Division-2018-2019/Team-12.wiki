@@ -1,11 +1,12 @@
 ## 3D model of Sub systems 
 ### User input 
-![](https://user-images.githubusercontent.com/47130704/54041424-b1598780-41ed-11e9-9f36-17444e5dda7d.jpeg) 
+![](https://user-images.githubusercontent.com/47130704/54083169-35bf1e00-4346-11e9-867e-3f98d8684442.jpeg) 
 
 ### Playing music 
 ![](https://user-images.githubusercontent.com/47130704/54041385-98e96d00-41ed-11e9-8b31-f7e64db534b0.jpeg) 
 
 ### Notification 
+![](https://user-images.githubusercontent.com/47130704/54083160-1a541300-4346-11e9-8a51-4fe91f57e072.jpeg)
 
 
 
