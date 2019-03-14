@@ -3,7 +3,7 @@
 ![](https://user-images.githubusercontent.com/47130704/54083169-35bf1e00-4346-11e9-867e-3f98d8684442.jpeg) 
 
 ### Playing music 
-![](https://user-images.githubusercontent.com/47130704/54041385-98e96d00-41ed-11e9-8b31-f7e64db534b0.jpeg) 
+![](https://user-images.githubusercontent.com/47130704/54331819-a6fe1a00-4641-11e9-9b41-67901095368f.jpeg) 
 
 ### Notification 
 ![](https://user-images.githubusercontent.com/47130704/54083160-1a541300-4346-11e9-8a51-4fe91f57e072.jpeg)
@@ -61,7 +61,7 @@
 ## Flow chart of sub systems 
 
  ### 1. User Input 
-![](https://user-images.githubusercontent.com/47130704/54075160-f9e27500-42c1-11e9-9378-306d64f4cf12.jpg) 
+![](https://user-images.githubusercontent.com/47130704/54331074-50431100-463e-11e9-9ac4-b614970b70d4.jpg) 
 
 ### 2. Play Music 
 ![](https://user-images.githubusercontent.com/47130704/54075129-7e80c380-42c1-11e9-8079-652fb730fff4.jpg)
@@ -96,6 +96,6 @@
 ![](https://user-images.githubusercontent.com/47130704/54075014-b71f9d80-42bf-11e9-8481-a82626710bf4.jpg) 
 
 ## Flow Chart 
-![](https://user-images.githubusercontent.com/47130704/54081177-61caa700-4326-11e9-9c5e-28ec1a2d465a.jpg)
+![](https://user-images.githubusercontent.com/47130704/54331195-dc553880-463e-11e9-80c6-ade279f9a7d7.jpg)
  
  
