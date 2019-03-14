@@ -42,8 +42,7 @@
 |1|LED bulbs|Light emitting diodes|RYGB colours of wavelength 633nm|22|-|
 |2|Resistors|Carbon|1k ohms|22|-|
 |3|Breadboard|-|Solderless board|1|-|
-|4|LCD module|LCD 1602|16 characters * 2 lines, 5V|1|-|
-|6|Jumper wires|-|tinned copper wires|3|-|
+|4|Jumper wires|-|tinned copper wires|3|-|
 
 
 
