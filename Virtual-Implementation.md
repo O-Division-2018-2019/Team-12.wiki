@@ -32,6 +32,8 @@
 |2|Flashing|Aluminium/steel and nuts bolts| (7cm * 5cm)|2|cutting and drilling holes| 
 |3|Fishing pole rails|Chop Sticks and nuts bolts|(12cm * 5cm)|1|cutting and drilling holes| 
 |4|Jumper wires|-|tinned copper wires|8|-|
+|5|Servo Motor TS-53|-|4.8V, 3.02 kg-cm|1|-| 
+|6|Servo SG-90|4.8V, 1.8 kg-cm|1|-| 
 
 ### 3. Notification
 
@@ -41,7 +43,6 @@
 |2|Resistors|Carbon|1k ohms|22|-|
 |3|Breadboard|-|Solderless board|1|-|
 |4|LCD module|LCD 1602|16 characters * 2 lines, 5V|1|-|
-|5|Servo Motor TS-53|-|4.8V, 3.02 kg-cm|1|-| 
 |6|Jumper wires|-|tinned copper wires|3|-|
 
 
