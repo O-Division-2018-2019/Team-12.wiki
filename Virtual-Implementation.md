@@ -18,7 +18,7 @@
 |1|Binary Linkages|Plastic|one linkage of 10cm and another 5cm|2|-|
 |2|Micro Controller|Arduino Mega|AT2560|1|-|
 |3|Servo Motor SG-90|-|4.8V, 1.8 kg-cm|1|-|
-|4|LCD module|LCD 1602|16 characters * 2 lines, 5V|1|-|
+|4|||16 characters * 2 lines, 5V|1|-|
 |5|Bluetooth module|HC-05|32 bit MCU, 2.4 GHz support, leakage current 5mA|1|-| 
 |6| Potentiometer|-|10k ohms, 0.3W power rating|1|-|
 |7|Jumper wires|-|tinned copper wires|14|-|
@@ -39,7 +39,7 @@
 
 |Sl. no.|Part Name|Material with which part is made of|Description|Quantity|Fabrication| 
 |-------|---------|-----------------------------------|-----------|--------|-----------| 
-|1|LED bulbs|Light emitting diodes|RYGB colours of wavelength 633nm|22|-|
+|1|LCD module|LCD 1602|16 characters * 2 lines, 5V|1|-|
 |2|Resistors|Carbon|1k ohms|22|-|
 |3|Breadboard|-|Solderless board|1|-|
 |4|Jumper wires|-|tinned copper wires|3|-|
