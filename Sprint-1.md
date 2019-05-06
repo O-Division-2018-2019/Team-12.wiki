@@ -5,8 +5,9 @@ Acrylic linkages made from laser cutting
 
  Foam sheet as base for Servo motor1
 # Interaction aspect Details-
-Data Interaction- User given data is sent and recieved between bluetooth module and micro controller
- Energy Interaction- Power is supplied to Bluetooth module and Servo motor1
+_Data Interaction_ - User given data is sent and recieved between bluetooth module and micro controller. 
+
+ _Energy Interaction_ - Power is supplied to Bluetooth module and Servo motor1
 # Program-
 #include<Servo.h>  
 Servo s1;  
