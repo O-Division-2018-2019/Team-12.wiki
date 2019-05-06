@@ -1,7 +1,8 @@
 # Sub System -
  User Input
 # Fabrication Plan -
-Acrylic linkages made from laser cutting
+Acrylic linkages made from laser cutting  
+
  Foam sheet as base for Servo motor1
 # Interaction aspect Details-
 Data Interaction- User given data is sent and recieved between bluetooth module and micro controller
