@@ -59,6 +59,7 @@ delay(200);
 # Functionality Test Plan 
 |Functions|Planned Inputs|Test Procedure|Expected Output|Pass/Fail| 
 |---------|--------------|--------------|---------------|---------| 
-|Servo2|Servo should tap the piano key at particular angle given by servo1|Servo2.attach() , servo2.write() and void playKey()|servo should rotate from 70 to 90|Pass|
+|Servo2|Servo should tap the piano key at particular angle given by servo1|provide angle by Servo2.attach() , servo2.write() and void playKey()|servo should rotate from 70 to 90|Pass| 
+|Linkage mechanism|Servo2 should move horizontally according to angle of servo1|provide angle by |splayKey() and s1.write()|Servo2 should traverse from 0 to 110 along aluminium rod|Pass|
  
 
