@@ -1,1 +1,3 @@
-.
+We have prepared a **ROBOTIC PIANO** with two servos(one for sliding across piano and another for playing keys).According to piano keys angles are set for servos .For a particular notes program is written with respect to angles of keys.An **MIT inventor app** is created to take user input song .This works with **Bluetooth**. A **LCD** display is kept at the top to print the song name the user has selected. With the given need statement of **ROBOT MUSICIAN**, we decided to take piano as our instrument,four different models were designed out of which one containing **linkage mechanism** using two servos was implemented. 
+
+_Future scope_- As per our testing the bot is able to play piano as long as **3-4** hours. This could be helpful to replace human musicians in bands and archestra.It can also serve purpose of learning the musical instruments
