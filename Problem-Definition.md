@@ -71,13 +71,10 @@ _Problem definition version 1.2_
  For an upcoming event there is a need of robot musician which plays pleasant music using piano (37 keys) to entertain audience within 5 m radius, which should be durable,Audible,compatible,and made up of light weight materials. The dimension should be 43.44 * 17.4 * 5.6(in cms).The project cost should not exceed 2500 RS,it should play atleast for 3 hours. It should be completed within 45 days.
 
 ### Establish functions 
-1. The robot should record and store the music.
-2. wireless controlled bot.
-3. The robot should contain equilizer. 
-4. Display "welcome,let's begin" message.
-5. Keep ready next music in queue.
-6. Along with tone music name should be displayed.
-7. Robot should rotate. 
+1. wireless controlled bot.
+2. Display "welcome,let's begin" message.
+3.  Keep ready next music in queue.
+4. Along with tone music name should be displayed.
 
 
 
