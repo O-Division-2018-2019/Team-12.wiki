@@ -108,6 +108,7 @@ void loop()
 # Functionality Test Plan 
 |Functions|Planned Inputs|Test Procedure|Expected Output|Pass/Fail| 
 |---------|--------------|--------------|---------------|---------| 
-|
+|Bluetooth|Select and play music through bluetooth|using serial.data() and if else cases in program|if(data=='1'') play 1st music else play 2nd music|Pass|
+|Servo1|make servo rotate from 0 to 110|using servo1.attach() and servo1.write()|servo is expected to rotate from 0 to 110|Pass| 
 
 
